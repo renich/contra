@@ -4,8 +4,10 @@ IFS=$'\n\t'
 
 # contra-community.bash - Wrapper for Contra Community CLI operations
 
-readonly SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-readonly PYTHON_CLI="${SCRIPT_DIR}/contra-community.py"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+readonly SCRIPT_DIR
+PYTHON_CLI="${SCRIPT_DIR}/contra-community.py"
+readonly PYTHON_CLI
 
 usage() {
    cat << 'USG'
