@@ -47,7 +47,7 @@ Added
 
 * **Model Context Protocol (MCP) Self-Healing**: Implemented automated RFC 6749 token refresh in `scripts/contra-cli.py <scripts/contra-cli.py>`_ and `scripts/auth-contra.py <scripts/auth-contra.py>`_ to resolve 60-minute token expiration silently.
 
-* **Consulting & Engineering Operations Manual**: Codified end-to-end consulting protocols in `docs/consulting-engineering-workflow.rst <docs/consulting-engineering-workflow.rst>`_, covering lead triage, SOW drafting, prepare-and-confirm safety boundaries, weekly digests, and PJP persistence.
+* **Consulting & Engineering Operations Manual**: Codified end-to-end consulting protocols in `docs/consulting-engineering-workflow.rst <docs/consulting-engineering-workflow.rst>`_, covering commercial pricing invariants ($3,000 floor, $3,000–$6,500 sprints, $2,000/week retainers), sovereign technical stances, Monday operational cadence, lead triage, SOW drafting, prepare-and-confirm safety boundaries, weekly digests, and PJP persistence.
 
 * **Weekly Engineering Dispatch Manual**: Authored `docs/weekly-dispatch-2026-w38.rst <docs/weekly-dispatch-2026-w38.rst>`_ capturing Week 38 telemetry (326 commits, 30 repos, micros invariants, crinit v0.1.0 release).
 

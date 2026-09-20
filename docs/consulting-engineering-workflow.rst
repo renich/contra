@@ -183,6 +183,42 @@ When inquiries or leads arrive through Contra or external channels, they pass th
 * Deliverables are submitted with reproducible test suites, runbooks, and git commits.
 * Payout release is triggered on Contra upon milestone verification, followed by automated review requests and fractional retainer proposals.
 
+Commercial Stances & Pricing Invariants
+========================================
+
+1. Pricing Floor & Commercial Architecture
+------------------------------------------
+
+* **Minimum Engagement Floor**: $3,000 USD. Reject projects below this boundary.
+* **Productized Sprints**: $3,000 – $6,500 USD fixed price with strictly enumerated deliverables and explicit out-of-scope boundaries.
+* **Fractional Advisory Retainer**: $2,000 USD/week ($8,000 USD/month) for ongoing principal architecture, platform leadership, and SRE guidance.
+* **Advisory Hourly Benchmark**: $150 – $225 USD/hr (used strictly for internal sizing benchmarks; never exposed as a race-to-the-bottom hourly meter).
+* **Escrow Guarantee**: 0% freelancer platform commission via Contra. Work commences only after the initial milestone is fully funded in escrow.
+
+2. Engineering & Operational Stances
+------------------------------------
+
+* **Sovereignty & Open Standards**: Specialize exclusively in Linux (Fedora, RHEL, CentOS Stream), rootless containers (Podman/Quadlets, Kubernetes/OpenShift), IaC (OpenTofu, Ansible FQCN), and zero-trust architectures. Reject closed, proprietary vendor traps.
+* **Async-First Delivery**: Eliminate synchronous meeting waste through structured async weekly digests, git artifacts, and recorded video/terminal walkthroughs.
+* **Radical Candor**: Deliver honest, unvarnished architectural audits. Expose single points of failure, unstated assumptions, and security flaws directly before contract signing.
+
+Weekly Operational Cadence (Monday Protocol)
+============================================
+
+Every Monday morning, our operating cycle executes the following 4-step sequence:
+
+1. **Cockpit & Inbound Audit**:
+   * Verify identity, OAuth token validity, and Co-Agent intake settings: ``./scripts/contra-cli.bash status``.
+   * Inspect unread chat conversations and client inquiries: ``./scripts/contra-cli.bash messages``.
+2. **Telemetry Ingestion (Chronicle)**:
+   * Run ``chronicle export -f md -c --this-week`` to harvest ground-truth commits, deep-work sessions, churn metrics, and PJP architectural decisions.
+3. **Weekly Engineering Dispatch**:
+   * Synthesize the weekly narrative into a new dispatch manual (e.g. ``docs/weekly-dispatch-2026-w39.rst``).
+   * Publish live to Contra Community with a 3D isometric OctaneRender cover using ``scripts/contra-community.bash post``.
+4. **Outbound/Pipeline Review**:
+   * Review high-leverage outbound opportunities (VMware Broadcom migrations, GCP/AWS FinOps bleeds).
+   * Follow up on pending proposals or active client sprint milestones.
+
 Project Journaling Protocol (PJP)
 =================================
 
