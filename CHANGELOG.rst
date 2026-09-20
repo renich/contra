@@ -56,4 +56,6 @@ Added
 Changed
 -------
 
+* Claimed and synchronized custom Contra handle `@evalinux <https://contra.com/evalinux>`_, updating profile essentials and identity across documentation and CLI automation.
+* Populated complete public profile bio with 20+ year enterprise track record (ADIP, AdvantageMLS, Modelyo, CloudSigma, Grupo QUID) and 6 verified authority links (LinkedIn, X/Twitter, GitLab, EVALinux, Blog, MxOS).
 * Hardened repository documentation formatting standards across all `.rst` files, eliminating spaces around forward slashes (``word/word``) and validating clean compilation via ``rstcheck``.

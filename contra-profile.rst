@@ -6,6 +6,7 @@ Contra.com Profile & Positioning Master
 :Role: Principal Infrastructure Architect | SRE & Platform Lead | RHCE
 :Location: Ixtlahuacán de los Membrillos, Jalisco, México (Remote Worldwide)
 :Email: renich@evalinux.com
+:Contra: https://contra.com/evalinux
 :LinkedIn: https://linkedin.com/in/renich
 :GitLab: https://gitlab.com/renich
 :Websites: https://evalinux.com | https://mx-os.mx | https://blog.woralelandia.com
@@ -17,6 +18,7 @@ Profile Essentials
 ==================
 
 :Display Name: René (Rénich) Bon Ćirić
+:Contra Handle: @evalinux (https://contra.com/evalinux)
 :Professional Title: Principal Infrastructure Architect | SRE & Platform Lead
 :Platform Model: Productized milestones & fractional advisory retainers
 :Advisory Benchmark: $150 – $225/hr
