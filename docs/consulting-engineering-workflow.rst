@@ -137,7 +137,7 @@ Contra MCP write operations (creating/updating services, projects, invoices, or 
 * `scripts/contra-cli.bash <../scripts/contra-cli.bash>`_: Bash wrapper enforcing ``set -euo pipefail`` and scoped variables.
 * `scripts/prepare-banner-updates.py <../scripts/prepare-banner-updates.py>`_ and `scripts/confirm-banner-updates.py <../scripts/confirm-banner-updates.py>`_: Batch automation for service and portfolio banner deployments.
 * `scripts/prepare-5-new-services.py <../scripts/prepare-5-new-services.py>`_ and `scripts/confirm-5-new-services.py <../scripts/confirm-5-new-services.py>`_: Batch creation and publishing of productized services.
-* `scripts/publish_contra_post.py <../scripts/publish_contra_post.py>`_: Automated community dispatch tool interfacing with Contra's Relay GraphQL API.
+* `scripts/contra-community.bash <../scripts/contra-community.bash>`_ and `scripts/contra-community.py <../scripts/contra-community.py>`_: Production CLI suite for publishing social dispatches and querying community posts.
 
 4. Contra Community Feed Automation (Reverse-Engineered Relay Pipeline)
 -----------------------------------------------------------------------

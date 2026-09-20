@@ -61,5 +61,5 @@ Publication Status
 * **Relay Entity ID**: ``WyJTb2NpYWxQb3N0IiwxMzY5OTc2XQ==``
 * **Post Slug**: ``xTdaMev8``
 * **Image CDN Asset**: ``https://media.contra.com/image/upload/ryerg7rwwlxihhxpcdqp`` (ContraImage ID ``WyJDb250cmFJbWFnZSIsMjQ0MDE4NDE3XQ==``)
-* **Publication Pipeline**: Fully automated via ``scripts/publish_contra_post.py`` utilizing reverse-engineered Relay GraphQL operations and Cloudinary direct multipart upload.
+* **Publication Pipeline**: Fully automated via ``scripts/contra-community.bash`` utilizing reverse-engineered Relay GraphQL operations and Cloudinary direct multipart upload.
 
