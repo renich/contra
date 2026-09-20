@@ -54,10 +54,10 @@ This repository governs the independent consulting, systems architecture, and en
 
 ```mermaid
 flowchart LR
-    A["Inbound / Lead Brief"] --> B{"5-Min Triage Rubric\n(Budget / Tech / Scope)"}
+    A["Inbound/Lead Brief"] --> B{"5-Min Triage Rubric\n(Budget/Tech/Scope)"}
     B -- "Mismatched" --> C["Polite Decline\n(Zero wasted cycles)"]
-    B -- "Qualified" --> D["Async Discovery\n(1-2 rounds / 20m call)"]
-    D --> E["Draft SOW / Proposal\n(Modular components)"]
+    B -- "Qualified" --> D["Async Discovery\n(1-2 rounds/20m call)"]
+    D --> E["Draft SOW/Proposal\n(Modular components)"]
     E --> F["Contra Contract\n& Escrow Setup"]
     F --> G["Milestone Delivery\n& Async Weekly Digest"]
     G --> H["Sign-off, Review\n& Retainer Pitch"]
@@ -72,7 +72,7 @@ flowchart LR
 - Proposals live under `clients/<client-name>/proposal.rst`.
 - Always itemize:
   - **Context & Problem Statement**: What is broken or missing.
-  - **Proposed Architecture / Solution**: High-level technical approach.
+  - **Proposed Architecture/Solution**: High-level technical approach.
   - **Milestones & Deliverables**: Exact tangible artifacts (repos, configs, docs).
   - **Acceptance Criteria**: Verifiable tests/benchmarks for milestone payout.
   - **Explicitly Out of Scope**: Everything not explicitly listed.
@@ -94,5 +94,5 @@ flowchart LR
 
 - Cockpit check: `ajourn status`
 - Log high-leverage decision: `ajourn log -m "DEC: <decision>" -t "DEC"`
-- Log client discovery / gotcha: `ajourn log -m "GOT: <discovery>" -t "GOT"`
+- Log client discovery/gotcha: `ajourn log -m "GOT: <discovery>" -t "GOT"`
 - Update state: `ajourn state set <key> <value>`
