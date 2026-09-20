@@ -31,4 +31,4 @@ diagrams:
 
 .PHONY: clean
 clean:
-	rm -rf __pycache__ scripts/__pycache__ *~ .*.un~ prepared_drafts.json
+	rm -rf __pycache__ scripts/__pycache__ *~ .*.un~ prepared_drafts.json prepared_case_study_drafts.json

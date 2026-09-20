@@ -32,7 +32,7 @@ Added
    * `Custom Linux Distribution & Immutable OS Engineering: mkosi & UKI <services/custom-linux-distro-immutable-os.rst>`_
    * `Core Sovereign Network Services: BIND9 DNSSEC, Kea DHCP & Chrony NTP <services/core-network-services-dns-dhcp-ntp.rst>`_
 
-* **Flagship Portfolio Case Studies**: Published 4 verified technical postmortems detailing enterprise client architecture deliveries:
+* **Flagship Portfolio Case Studies**: Published 4 verified technical postmortems detailing enterprise client architecture deliveries, populating full rich-text bodies and embedded D2 systems architecture diagrams to live Contra portfolio entities via automated MCP prepare/confirm pipelines:
    * `Enterprise Cloud Migration: 4,500 Instances to OpenStack on OpenShift <case-studies/adip-openstack-openshift-migration.rst>`_ (ADIP)
    * `$45k/Year Cloud Cost Optimization & Zero-Downtime OS Modernization <case-studies/advantagemls-gcp-cost-optimization.rst>`_ (AdvantageMLS)
    * `High-Availability OpenStack Control Plane on Google Cloud Platform <case-studies/modelyo-openstack-on-gcp.rst>`_ (Modelyo)
