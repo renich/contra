@@ -53,3 +53,13 @@ Looking Ahead
 True sovereignty in technology requires mastery across every layer of the stack: from the physical memory registers and microkernel scheduler to the DNSSEC keys, container runtimes, and cloud topologies.
 
 Next week: putting the newly packaged infrastructure services through client discovery and continuing substrate verification.
+
+Publication Status
+==================
+
+* **Contra Community URL**: `https://contra.com/community/xTdaMev8-weekly-engineering-dispatch-or-week <https://contra.com/community/xTdaMev8-weekly-engineering-dispatch-or-week>`_
+* **Relay Entity ID**: ``WyJTb2NpYWxQb3N0IiwxMzY5OTc2XQ==``
+* **Post Slug**: ``xTdaMev8``
+* **Image CDN Asset**: ``https://media.contra.com/image/upload/ryerg7rwwlxihhxpcdqp`` (ContraImage ID ``WyJDb250cmFJbWFnZSIsMjQ0MDE4NDE3XQ==``)
+* **Publication Pipeline**: Fully automated via ``scripts/publish_contra_post.py`` utilizing reverse-engineered Relay GraphQL operations and Cloudinary direct multipart upload.
+

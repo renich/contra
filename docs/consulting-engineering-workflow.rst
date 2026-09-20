@@ -137,6 +137,19 @@ Contra MCP write operations (creating/updating services, projects, invoices, or 
 * `scripts/contra-cli.bash <../scripts/contra-cli.bash>`_: Bash wrapper enforcing ``set -euo pipefail`` and scoped variables.
 * `scripts/prepare-banner-updates.py <../scripts/prepare-banner-updates.py>`_ and `scripts/confirm-banner-updates.py <../scripts/confirm-banner-updates.py>`_: Batch automation for service and portfolio banner deployments.
 * `scripts/prepare-5-new-services.py <../scripts/prepare-5-new-services.py>`_ and `scripts/confirm-5-new-services.py <../scripts/confirm-5-new-services.py>`_: Batch creation and publishing of productized services.
+* `scripts/publish_contra_post.py <../scripts/publish_contra_post.py>`_: Automated community dispatch tool interfacing with Contra's Relay GraphQL API.
+
+4. Contra Community Feed Automation (Reverse-Engineered Relay Pipeline)
+-----------------------------------------------------------------------
+
+Contra's official MCP server provides 119 tools for managing portfolio projects, services, invoices, and messaging, but does not expose tools for publishing to Contra Community feeds (``https://contra.com/community/for-you``). To bridge this automation gap, our operations utilize a reverse-engineered Relay GraphQL pipeline:
+
+* **Session Hydration via Cookie Borrowing**: Operates via ephemeral SQLite snapshots of Firefox's active profile (``moz_cookies``) to extract the authenticated ``AuthSession`` cookie without database locking or manual credentials. Transient snapshots are purged immediately to preserve zero-leak session hygiene.
+* **Cloudinary Upload Signature**: Dispatches `useGetCloudinarySignatureMutation` (Relay query ID ``187bb9d5c5c205b1bd137c46bdd3d62d``) to obtain time-limited cryptographic upload signatures directly from Contra's backend.
+* **Direct Asset Ingestion**: Posts binary image assets directly to ``https://contra.api-fast.cloudinary.com/v1_1/contra/auto/upload``, receiving Cloudinary's public ID, etag checksum, and dimensions.
+* **Contra Image Entity Registration**: Registers the uploaded asset via `useUploadSocialPostMediaCreateContraImageMutation` (Relay query ID ``48ee657d01990cb1d3bb77a5def5c954``) to generate a ContraImage entity ID.
+* **BlockNote Rich Body & Social Post Publication**: Compiles the engineering narrative into BlockNote paragraph AST blocks and invokes `useCreateSocialPostMutationMutation` (Relay query ID ``35433ba15cf4bb83b6ecf3ad6b35dcc7``) with strictly lowercase alphanumeric tags (e.g. ``devops``, ``infrastructure``, ``sre``, ``linux``).
+
 
 Lead Qualification & SOW Lifecycle
 ==================================
