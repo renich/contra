@@ -5,15 +5,15 @@ Enterprise FreeIPA HA & Centralized PKI/CA Infrastructure
 :Format: Fixed-Scope Engineering Sprint
 :Price: $5,500 USD (Fixed Price)
 :Timeline: 2 weeks
-:Target Platform: Red Hat Enterprise Linux / CentOS Stream 9/10 / Fedora
-:Core Technologies: FreeIPA / Red Hat IdM, 389 Directory Server, MIT Kerberos, Dogtag Certificate System, SSSD, Certmonger, DNSSEC, Ansible IdM
+:Target Platform: Red Hat Enterprise Linux/CentOS Stream 9/10/Fedora
+:Core Technologies: FreeIPA/Red Hat IdM, 389 Directory Server, MIT Kerberos, Dogtag Certificate System, SSSD, Certmonger, DNSSEC, Ansible IdM
 
 Executive Overview
 ==================
 
 Fragmented user accounts, scattered SSH keys, unmanaged sudo privileges, and expired TLS certificates represent the largest operational security liabilities in modern infrastructure.
 
-We deploy a production-hardened, multi-master High-Availability (HA) FreeIPA / Red Hat Identity Management (IdM) domain combined with a multi-tier Public Key Infrastructure (PKI). This unified sovereign architecture delivers centralized identity management, Kerberos Single Sign-On (SSO), Host-Based Access Control (HBAC), automated host certificate issuance, and centralized sudo governance across your entire Linux server fleet.
+We deploy a production-hardened, multi-master High-Availability (HA) FreeIPA/Red Hat Identity Management (IdM) domain combined with a multi-tier Public Key Infrastructure (PKI). This unified sovereign architecture delivers centralized identity management, Kerberos Single Sign-On (SSO), Host-Based Access Control (HBAC), automated host certificate issuance, and centralized sudo governance across your entire Linux server fleet.
 
 Why Enterprise FreeIPA & Centralized Identity?
 ==============================================

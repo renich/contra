@@ -5,7 +5,7 @@ Custom Linux Distribution & Immutable OS Engineering: mkosi & UKI
 :Format: Fixed-Scope Engineering Sprint
 :Price: $6,000 USD (Fixed Price)
 :Timeline: 2 weeks
-:Target Platform: CentOS Stream 10 / Fedora / RHEL / Bare Metal / Cloud / Edge
+:Target Platform: CentOS Stream 10/Fedora/RHEL/Bare Metal/Cloud/Edge
 :Core Technologies: mkosi, Unified Kernel Images (UKI), systemd-repart, systemd-boot, dm-verity, TPM2, SecureBoot, systemd-sysext
 
 Executive Overview

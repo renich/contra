@@ -97,7 +97,7 @@ Packaged Services
    * *Timeline*: 5–7 business days
    * *Deliverable*: Technical findings brief, D2/Mermaid architecture diagrams, prioritized remediation roadmap.
 
-#. `Fractional Principal SRE / Platform Architect <services/fractional-principal-sre.rst>`_
+#. `Fractional Principal SRE/Platform Architect <services/fractional-principal-sre.rst>`_
    
    * *Format*: Retainer ($2,000/week or $7,500/month)
    * *Commitment*: 10–15 hrs/week high-leverage architecture review, PR vetting, and incident prevention.
@@ -110,7 +110,7 @@ Packaged Services
 
 #. `Autonomous AI & Agent Workflow Integration <services/ai-agent-workflow-integration.rst>`_
    
-   * *Format*: Fixed Scope / Retainer ($4,000 – $10,000)
+   * *Format*: Fixed Scope/Retainer ($4,000 – $10,000)
    * *Timeline*: 2–4 weeks
    * *Deliverable*: Deterministic agent harnesses, MCP tool servers, self-healing pipelines, test harness.
 

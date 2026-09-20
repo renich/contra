@@ -39,7 +39,7 @@ Services allow clients to hire you instantly for a predefined scope:
 
 * **Fixed Price**: Standardized discovery audits, compliance reviews, or container migrations with defined delivery windows (e.g. 5–7 days).
 * **Flexible Milestones**: Multi-phase engagements where each phase requires separate client escrow funding.
-* **Monthly / Weekly Retainers**: Fractional principal SRE advisory, ongoing platform governance, and architecture steering.
+* **Monthly/Weekly Retainers**: Fractional principal SRE advisory, ongoing platform governance, and architecture steering.
 
 3. Inquiries & Custom Proposals
 -------------------------------
@@ -61,7 +61,7 @@ Contra Escrow & Payment Lifecycle
    [Deliverable Delivered & Tested] -> [Milestone Completion Submitted on Contra]
            |
            v
-   [Client Reviews Deliverable] -> [Escrow Released to Bank / Stripe]
+   [Client Reviews Deliverable] -> [Escrow Released to Bank/Stripe]
            |
            v
    [Client Funds Milestone 2 Escrow] -> [Phase 2 Commences]

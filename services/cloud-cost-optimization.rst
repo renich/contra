@@ -5,7 +5,7 @@ Cloud FinOps & Infrastructure Cost Optimization Sprint
 :Format: Fixed-Scope Engineering Sprint
 :Price: $4,500 USD (Fixed Price)
 :Timeline: 2 weeks
-:Target Platform: Google Cloud Platform (GCP) / Amazon Web Services (AWS)
+:Target Platform: Google Cloud Platform (GCP)/Amazon Web Services (AWS)
 :Core Technologies: OpenTofu, Terraform, FinOps, CDN Edge Caching, GCP/AWS Budgets
 
 Executive Overview

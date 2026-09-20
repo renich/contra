@@ -5,15 +5,15 @@ High-Availability Ingress & Hardened Reverse Proxies: HAProxy & Caddy
 :Format: Fixed-Scope Engineering Sprint
 :Price: $3,500 USD (Fixed Price)
 :Timeline: 1 week
-:Target Platform: Fedora / CentOS Stream 10 / RHEL 9/10 / Linux Containers
-:Core Technologies: HAProxy, Caddy, Keepalived (VRRP), systemd, TLS 1.3, Let's Encrypt / ZeroSSL, Prometheus Exporter
+:Target Platform: Fedora/CentOS Stream 10/RHEL 9/10/Linux Containers
+:Core Technologies: HAProxy, Caddy, Keepalived (VRRP), systemd, TLS 1.3, Let's Encrypt/ZeroSSL, Prometheus Exporter
 
 Executive Overview
 ==================
 
 Ingress bottlenecks, ungraceful configuration reloads, single-point-of-failure load balancers, and flawed TLS setups degrade application performance and expose critical backend services to public exploitation.
 
-We design and deploy high-throughput, resilient ingress gateways utilizing synchronized **HAProxy** and hardened **Caddy** reverse proxies. Backed by **Keepalived Virtual Router Redundancy Protocol (VRRP)** for sub-second IP failover, our edge architectures feature automated Let's Encrypt / ZeroSSL TLS certificate lifecycles, intelligent DDoS mitigation rate limiting, dynamic backend health probing, and hitless graceful configuration reloads.
+We design and deploy high-throughput, resilient ingress gateways utilizing synchronized **HAProxy** and hardened **Caddy** reverse proxies. Backed by **Keepalived Virtual Router Redundancy Protocol (VRRP)** for sub-second IP failover, our edge architectures feature automated Let's Encrypt/ZeroSSL TLS certificate lifecycles, intelligent DDoS mitigation rate limiting, dynamic backend health probing, and hitless graceful configuration reloads.
 
 Why Enterprise Ingress with HAProxy & Caddy?
 ============================================
@@ -26,8 +26,8 @@ Why Enterprise Ingress with HAProxy & Caddy?
 Core Deliverables
 =================
 
-1. Redundant Active-Passive / Active-Active Gateway Cluster
------------------------------------------------------------
+1. Redundant Active-Passive/Active-Active Gateway Cluster
+---------------------------------------------------------
 
 * Deployment of twin edge gateway nodes coordinated by Keepalived VRRP with track scripts and automated priority promotion.
 * Linux kernel network parameter hardening (``net.ipv4.ip_nonlocal_bind``, socket buffers, TCP keepalive, file descriptor limits).
@@ -44,7 +44,7 @@ Core Deliverables
 3. Hardened Caddy Edge Proxy & Automated PKI
 --------------------------------------------
 
-* Automated TLS 1.3 termination utilizing ACME protocols (Let's Encrypt / ZeroSSL) with DNS-01 or HTTP-01 challenge automation.
+* Automated TLS 1.3 termination utilizing ACME protocols (Let's Encrypt/ZeroSSL) with DNS-01 or HTTP-01 challenge automation.
 * Mutual TLS (mTLS) enforcement for administrative dashboards, APIs, and partner ingress routes.
 * Modern HTTP/3 (QUIC) transport enablement cutting mobile client handshake latencies by up to 50%.
 

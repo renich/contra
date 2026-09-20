@@ -3,7 +3,7 @@ Global Virtualization Scaling to 150,000+ Tenant VMs & S3 Storage
 =================================================================
 
 :Role: Senior Systems Administrator & Infrastructure Deployment Engineer
-:Client / Context: CloudSigma (Global Infrastructure-as-a-Service Provider)
+:Client/Context: CloudSigma (Global Infrastructure-as-a-Service Provider)
 :Timeline: Multi-Year Platform Engineering & Expansion
 :Core Technologies: KVM/QEMU, Libvirt, Podman, Minio (S3), Ceph/GlusterFS, SELinux, Puppet, Linux Kernel Networking
 

@@ -5,7 +5,7 @@ Core Sovereign Network Services: BIND9 DNSSEC, Kea DHCP & Chrony NTP
 :Format: Fixed-Scope Engineering Sprint
 :Price: $3,500 USD (Fixed Price)
 :Timeline: 1 week
-:Target Platform: Fedora / CentOS Stream 10 / RHEL 9/10 / Linux Containers
+:Target Platform: Fedora/CentOS Stream 10/RHEL 9/10/Linux Containers
 :Core Technologies: BIND 9.18+, DNSSEC, Kea DHCP (HA Hook & PostgreSQL backend), Chrony NTP, Firewalld, SELinux
 
 Executive Overview

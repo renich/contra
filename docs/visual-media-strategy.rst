@@ -38,12 +38,12 @@ Asset Specifications & Dimensions
    * - Project Hero Banner
      - 1920x1080 px
      - 16:9
-     - PNG / WebP (Dark theme, D2 rendered or stylized SVG)
+     - PNG/WebP (Dark theme, D2 rendered or stylized SVG)
 
    * - Service Card Preview
      - 1200x800 px
      - 3:2
-     - PNG / WebP (Clean visual iconography or system schematic)
+     - PNG/WebP (Clean visual iconography or system schematic)
 
    * - Inline Architecture Diagram
      - 1600x900 px
@@ -58,7 +58,7 @@ Asset Specifications & Dimensions
    * - Case Study Video Walkthrough
      - 1080p (60fps)
      - 16:9
-     - MP4 (H.264 / AAC) or Loom/YouTube embed
+     - MP4 (H.264/AAC) or Loom/YouTube embed
 
 Tooling Recipes on Fedora Linux
 ===============================
@@ -93,7 +93,7 @@ To demonstrate tools like ``crinit``, ``shellmin``, ``wa-cli``, or ``pjp`` in ac
       # Execute target workflow (e.g. crinit build, make test, pjp status)
       exit
 
-#. **Convert to high-framerate GIF / MP4**:
+#. **Convert to high-framerate GIF/MP4**:
 
    .. code-block:: bash
 

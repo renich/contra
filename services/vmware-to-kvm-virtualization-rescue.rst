@@ -2,10 +2,10 @@
 VMware Virtualization Rescue: Sovereign Migration to KVM & Ceph
 ===============================================================
 
-:Format: Turnkey Migration Sprints / Cluster Packages
-:Price: $6,500 USD (Baseline 1–3 Host Cluster / Up to 30 VMs)
+:Format: Turnkey Migration Sprints/Cluster Packages
+:Price: $6,500 USD (Baseline 1–3 Host Cluster/Up to 30 VMs)
 :Timeline: 2–3 weeks
-:Target Platform: CentOS Stream 10 / Red Hat Enterprise Linux / Fedora Server
+:Target Platform: CentOS Stream 10/Red Hat Enterprise Linux/Fedora Server
 :Core Technologies: KVM, QEMU, libvirt, Ceph, Linux Software RAID (``mdadm``), LACP Bonding, SELinux
 
 Executive Overview
@@ -83,7 +83,7 @@ Engagement Process
 ==================
 
 #. **Phase 1: Free Sizing & Feasibility Audit (Day 1–3)**:
-   Review RVTools / vCenter inventory exports to calculate compute requirements and verify migration feasibility with zero network intrusion.
+   Review RVTools/vCenter inventory exports to calculate compute requirements and verify migration feasibility with zero network intrusion.
 
 #. **Phase 2: Target Hypervisor Deployment & Tuning (Day 4–7)**:
    Provision physical hardware, configure network bonding, set up local Software RAID or Ceph cluster, and apply SELinux policies.

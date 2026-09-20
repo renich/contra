@@ -31,8 +31,8 @@ Commercial Viability Gate
 Budget Realism
 --------------
 
-* Fixed-price milestone corresponds to minimum rate ($1,000+ per milestone/project).
-* Retainers start at $1,500+/week or $5,000+/month.
+* Fixed-price milestone corresponds to minimum rate ($3,000+ per milestone/project).
+* Retainers start at $2,000+/week or $7,500+/month.
 * Client accepts milestone-based escrow on Contra.
 
 Timeline Realism

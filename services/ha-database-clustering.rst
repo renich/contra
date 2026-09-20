@@ -5,7 +5,7 @@ High-Availability Database Cluster Deployment & Hardening
 :Format: Fixed-Scope Engineering Sprint
 :Price: $5,000 USD (Fixed Price)
 :Timeline: 2 weeks
-:Target Platform: CentOS Stream 10 / RHEL 10 / PostgreSQL / MariaDB Galera
+:Target Platform: CentOS Stream 10/RHEL 10/PostgreSQL/MariaDB Galera
 :Core Technologies: PostgreSQL (Patroni, pgBouncer, WAL-G), MariaDB Galera, Keepalived/HAProxy, SELinux
 
 Executive Overview

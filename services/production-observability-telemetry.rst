@@ -5,7 +5,7 @@ Production Observability & SRE Telemetry Platform
 :Format: Fixed-Scope Engineering Sprint
 :Price: $3,500 USD (Fixed Price)
 :Timeline: 1–2 weeks
-:Target Platform: CentOS Stream 10 / Prometheus / Grafana
+:Target Platform: CentOS Stream 10/Prometheus/Grafana
 :Core Technologies: Prometheus, Grafana, Alertmanager, systemd-journald, Node Exporter, Blackbox Exporter
 
 Executive Overview

@@ -5,7 +5,7 @@ Scope of Work (SOW): [Client Name] - [Project Title]
 :Consultant: René (Rénich) Bon Ćirić (Principal Infrastructure Architect)
 :Client: [Client Company Name]
 :Date: [YYYY-MM-DD]
-:Platform Contract: Contra.com (Fixed Milestone / Retainer)
+:Platform Contract: Contra.com (Fixed Milestone/Retainer)
 
 Executive Summary & Problem Context
 ===================================
@@ -39,8 +39,8 @@ Milestone 1: [Discovery, Audit & Architecture Specification]
 :Timeline: [e.g. 5 business days]
 :Contra Escrow Payout: $[Amount]
 
-Milestone 2: [Core Implementation / Automation]
------------------------------------------------
+Milestone 2: [Core Implementation/Automation]
+---------------------------------------------
 
 :Deliverables:
    * Tested code/scripts in target repository.

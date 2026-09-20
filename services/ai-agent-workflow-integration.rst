@@ -2,7 +2,7 @@
 Service: Autonomous AI & Agent Workflow Integration
 ===================================================
 
-:Pricing Model: Fixed Milestone / Retainer ($4,000 – $10,000)
+:Pricing Model: Fixed Milestone/Retainer ($4,000 – $10,000)
 :Turnaround: 2 to 4 weeks
 :Delivery Vehicle: Agent Tooling Architecture, Deterministic Harnesses, CI/CD Pipeline Integrations
 
@@ -20,14 +20,14 @@ Deterministic Agent Architecture
 --------------------------------
 
 * Multi-agent orchestration with dedicated roles (Architect, Adversarial Reviewer, Auditor, Coder).
-* Tool calling protocols (MCP / Model Context Protocol, JSON schema validation, sandboxed CLI execution).
+* Tool calling protocols (MCP/Model Context Protocol, JSON schema validation, sandboxed CLI execution).
 * Context window optimization and token efficiency strategies.
 
 Autonomous Self-Healing Pipelines
 ---------------------------------
 
 * Automated error capture, forensic reproduction, patch generation, and regression test verification.
-* Concurrency-safe persistent memory and journal state stores (PJP / structured ledger).
+* Concurrency-safe persistent memory and journal state stores (PJP/structured ledger).
 
 Enterprise Security & Isolation
 -------------------------------

@@ -36,7 +36,7 @@ Core Engineering Directives & Mindset
 3. Formatting & Documentation Standards
 ---------------------------------------
 
-* **No spaces around forward slashes**: Always write ``word/word`` (e.g. ``fixed-price/retainer``, ``SRE/DevOps``, ``Linux/Fedora``, ``inbound/outbound``, ``DNS/NTP/DHCP``, ``HAProxy/Caddy``, ``mkosi/UKI``, ``Mock/Koji``), NEVER ``word / word``.
+* **No spaces around forward slashes**: Always write ``word/word`` (e.g. ``fixed-price/retainer``, ``SRE/DevOps``, ``Linux/Fedora``, ``inbound/outbound``, ``DNS/NTP/DHCP``, ``HAProxy/Caddy``, ``mkosi/UKI``, ``Mock/Koji``), NEVER ``word/word``.
 * **All documentation strictly in reStructuredText (``.rst``)**: Formatted per Sphinx/docutils standards, exact header overline/underline character lengths, 3-space indentation, no ``:caption:`` in code blocks. Verified via ``rstcheck``.
 
 Telemetry & Ground-Truth Ingestion (Chronicle)
@@ -73,9 +73,9 @@ We reject open-ended, billable-hour consulting models. Hourly billing misaligns 
   
   * **exu Mail Suite**: Crystal daemon, Exim/Dovecot, mTLS SPA dashboard → *Sovereign Enterprise Mail Server & exu Suite Deployment* ($3,000).
   * **EVALinux Core Infra**: BIND9 DNSSEC, Kea DHCP HA, Chrony NTP → *Core Sovereign Network Services* ($3,500).
-  * **FreeIPA / Red Hat IdM**: Multi-master directory, Dogtag PKI, SSSD, HBAC → *Enterprise FreeIPA HA & PKI Infrastructure* ($5,500).
+  * **FreeIPA/Red Hat IdM**: Multi-master directory, Dogtag PKI, SSSD, HBAC → *Enterprise FreeIPA HA & PKI Infrastructure* ($5,500).
   * **Edge Ingress**: Keepalived VRRP, HAProxy L4/L7, hardened Caddy → *High-Availability Ingress & Hardened Reverse Proxies* ($3,500).
-  * **mkosi / UKI**: Unified Kernel Images, dm-verity, TPM2 SecureBoot → *Custom Linux Distribution & Immutable OS Engineering* ($6,000).
+  * **mkosi/UKI**: Unified Kernel Images, dm-verity, TPM2 SecureBoot → *Custom Linux Distribution & Immutable OS Engineering* ($6,000).
   * **Packaging Infrastructure**: Mock/Koji chroots, GPG signing, createrepo_c → *Enterprise RPM Packaging & DNF Repositories* ($4,000).
 
 2. Rigorous Scope Boundaries
@@ -85,7 +85,7 @@ We reject open-ended, billable-hour consulting models. Hourly billing misaligns 
   
   * **Executive Overview**: Specific business and technical pain points eliminated.
   * **Core Deliverables**: Concrete, verifiable artifacts delivered to the client.
-  * **Engagement Process**: Day-by-day / week-by-week execution timeline.
+  * **Engagement Process**: Day-by-day/week-by-week execution timeline.
   * **In-Scope vs. Out-of-Scope**: Unambiguous contractual boundaries preventing scope creep.
 
 Visual Media & 3D Systems Architecture Pipeline
@@ -98,7 +98,7 @@ High consulting fees demand visual presentation that reflects enterprise sophist
 
 * **Backdrop**: Deep obsidian studio floor (``#000410``).
 * **Perspective**: 3D isometric projection with high-depth raytracing and volumetric neon lighting (OctaneRender style).
-* **Color Palette**: Electric cyan (network / data pipelines), emerald green (healthy / hardened states), warm amber/gold (cryptographic keys / legacy systems), and deep violet (identity / routing fabrics).
+* **Color Palette**: Electric cyan (network/data pipelines), emerald green (healthy/hardened states), warm amber/gold (cryptographic keys/legacy systems), and deep violet (identity/routing fabrics).
 * **HUD Overlay**: Translucent glass holographic telemetry panels displaying real metrics, status labels, and architectural layers.
 
 2. Media Generation & CDN Hosting
@@ -190,6 +190,6 @@ All architectural decisions, client discoveries, and state transitions are track
 
 * **Status Check**: ``ajourn status``
 * **Log Architectural Decisions**: ``ajourn log -m "DEC: <decision>" -t "DEC"``
-* **Log Technical Gotchas / Discoveries**: ``ajourn log -m "GOT: <discovery>" -t "GOT"``
+* **Log Technical Gotchas/Discoveries**: ``ajourn log -m "GOT: <discovery>" -t "GOT"``
 * **State Updates**: ``ajourn state set <key> <value>``
 * Routine shell commands are not micro-logged; only actionable knowledge deltas and state changes are preserved.

@@ -1,0 +1,59 @@
+=========
+Changelog
+=========
+
+All notable changes to the Contra consulting and systems engineering operations repository will be documented in this file.
+
+The format is based on `Keep a Changelog <https://keepachangelog.com/en/1.0.0/>`_, and this project adheres to `Semantic Versioning <https://semver.org/spec/v2.0.0.html>`_.
+
+Formatting Standard: All documentation strictly follows Sphinx reStructuredText conventions with zero spaces around forward slashes (``word/word``).
+
+Version 1.0.0 (2026-09-19)
+==========================
+
+Added
+-----
+
+* **Productized Enterprise Services Catalog**: Published 16 fixed-scope architecture packages ($3,000–$6,500) and fractional advisory retainers ($2,000/week or $7,500/month):
+   * `Infrastructure & Cloud Architecture Audit <services/infrastructure-architecture-audit.rst>`_
+   * `Fractional Principal SRE/Platform Architect <services/fractional-principal-sre.rst>`_
+   * `Hardened Linux & Container Infrastructure <services/hardened-linux-systems.rst>`_
+   * `Autonomous AI & Agent Workflow Integration <services/ai-agent-workflow-integration.rst>`_
+   * `Sovereign Git Forge & CI/CD Runner Platform Deployment <services/sovereign-git-forge-deployment.rst>`_
+   * `VMware Virtualization Rescue: Sovereign Migration to KVM & Ceph <services/vmware-to-kvm-virtualization-rescue.rst>`_
+   * `Cloud FinOps & Infrastructure Cost Optimization Sprint <services/cloud-cost-optimization.rst>`_
+   * `High-Availability Database Cluster Deployment & Hardening <services/ha-database-clustering.rst>`_
+   * `Zero-Trust Remote Access & Identity-Aware Architecture <services/zero-trust-infrastructure.rst>`_
+   * `Production Observability & SRE Telemetry Platform <services/production-observability-telemetry.rst>`_
+   * `Sovereign Enterprise Mail Server & exu Suite Deployment <services/sovereign-enterprise-mail-exu.rst>`_
+   * `Enterprise RPM Packaging, GPG Signing & Automated DNF Repositories <services/rpm-packaging-dnf-repos.rst>`_
+   * `Enterprise FreeIPA HA & Centralized PKI/CA Infrastructure <services/freeipa-ha-pki-ca.rst>`_
+   * `High-Availability Ingress & Hardened Reverse Proxies: HAProxy & Caddy <services/ha-ingress-hardened-proxies.rst>`_
+   * `Custom Linux Distribution & Immutable OS Engineering: mkosi & UKI <services/custom-linux-distro-immutable-os.rst>`_
+   * `Core Sovereign Network Services: BIND9 DNSSEC, Kea DHCP & Chrony NTP <services/core-network-services-dns-dhcp-ntp.rst>`_
+
+* **Flagship Portfolio Case Studies**: Published 4 verified technical postmortems detailing enterprise client architecture deliveries:
+   * `Enterprise Cloud Migration: 4,500 Instances to OpenStack on OpenShift <case-studies/adip-openstack-openshift-migration.rst>`_ (ADIP)
+   * `$45k/Year Cloud Cost Optimization & Zero-Downtime OS Modernization <case-studies/advantagemls-gcp-cost-optimization.rst>`_ (AdvantageMLS)
+   * `High-Availability OpenStack Control Plane on Google Cloud Platform <case-studies/modelyo-openstack-on-gcp.rst>`_ (Modelyo)
+   * `Global Virtualization Scaling to 150,000+ Tenant VMs & S3 Storage <case-studies/cloudsigma-global-kvm-scaling.rst>`_ (CloudSigma)
+
+* **Visual Systems Architecture Assets**: Generated and attached cohesive 3D isometric OctaneRender-style architecture covers across all 16 services and 4 portfolio projects on deep obsidian studio backdrops.
+
+* **Contra Community Automation Suite**:
+   * Reverse-engineered Contra's production Relay GraphQL architecture and Cloudinary direct multipart upload pipeline.
+   * Created `scripts/contra-community.py <scripts/contra-community.py>`_ and `scripts/contra-community.bash <scripts/contra-community.bash>`_ supporting automated social post publication and live post inspection by slug.
+   * Published Week 38 Engineering Dispatch live to Contra Community feed (`xTdaMev8 <https://contra.com/community/xTdaMev8-weekly-engineering-dispatch-or-week>`_).
+
+* **Model Context Protocol (MCP) Self-Healing**: Implemented automated RFC 6749 token refresh in `scripts/contra-cli.py <scripts/contra-cli.py>`_ and `scripts/auth-contra.py <scripts/auth-contra.py>`_ to resolve 60-minute token expiration silently.
+
+* **Consulting & Engineering Operations Manual**: Codified end-to-end consulting protocols in `docs/consulting-engineering-workflow.rst <docs/consulting-engineering-workflow.rst>`_, covering lead triage, SOW drafting, prepare-and-confirm safety boundaries, weekly digests, and PJP persistence.
+
+* **Weekly Engineering Dispatch Manual**: Authored `docs/weekly-dispatch-2026-w38.rst <docs/weekly-dispatch-2026-w38.rst>`_ capturing Week 38 telemetry (326 commits, 30 repos, micros invariants, crinit v0.1.0 release).
+
+* **Proposal & Intake Tooling**: Authored `proposals/intake-rubric.rst <proposals/intake-rubric.rst>`_, `proposals/sow-template.rst <proposals/sow-template.rst>`_, and `clients/_template/ <clients/_template/>`_.
+
+Changed
+-------
+
+* Hardened repository documentation formatting standards across all `.rst` files, eliminating spaces around forward slashes (``word/word``) and validating clean compilation via ``rstcheck``.

@@ -2,8 +2,8 @@
 Client Dossier: {{CLIENT_NAME}}
 ===============================
 
-:Company / Project: {{COMPANY}}
-:Contact Person: {{CONTACT_NAME}} ({{CONTACT_EMAIL}} / Contra: {{CONTRA_HANDLE}})
+:Company/Project: {{COMPANY}}
+:Contact Person: {{CONTACT_NAME}} ({{CONTACT_EMAIL}}/Contra: {{CONTRA_HANDLE}})
 :Status: ``Lead`` | ``Proposal Sent`` | ``Contract Active`` | ``Completed`` | ``Retainer Active``
 :Contract Type: ``Fixed Milestone`` | ``Weekly Retainer`` | ``Monthly Retainer``
 :Total Contract Value: ${{TOTAL_VALUE}}
@@ -60,4 +60,4 @@ Week 1 - [Date]
 
 * **Completed**:
 * **Next Steps**:
-* **Blockers / Required from Client**:
+* **Blockers/Required from Client**:

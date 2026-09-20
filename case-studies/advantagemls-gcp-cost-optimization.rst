@@ -3,7 +3,7 @@ $45k/Year Cloud Cost Optimization & Zero-Downtime OS Modernization
 ===================================================================
 
 :Role: Infrastructure Manager & Cloud Architect
-:Client / Context: AdvantageMLS (High-Volume Real Estate MLS Platform)
+:Client/Context: AdvantageMLS (High-Volume Real Estate MLS Platform)
 :Timeline: Long-term Infrastructure Management & Targeted Sprints
 :Core Technologies: Google Cloud Platform (GCP), OpenTofu, Terraform, CentOS Stream 10, CDN Edge Caching, Systemd
 

@@ -5,7 +5,7 @@ Sovereign Enterprise Mail Server & exu Suite Deployment
 :Format: Fixed-Scope Engineering Sprint
 :Price: $3,000 USD (Fixed Price)
 :Timeline: 1 week
-:Target Platform: CentOS Stream 10 / Exim / Dovecot / Caddy / exu Suite
+:Target Platform: CentOS Stream 10/Exim/Dovecot/Caddy/exu Suite
 :Core Technologies: exu Suite (Crystal), Exim MTA, Dovecot IMAP/POP3, Caddy, mutual TLS (mTLS), DKIM/DMARC/SPF
 
 Executive Overview

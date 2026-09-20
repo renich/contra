@@ -3,7 +3,7 @@ High-Availability OpenStack Control Plane on Google Cloud Platform
 ==================================================================
 
 :Role: Lead Cloud Infrastructure Consultant
-:Client / Context: Modelyo
+:Client/Context: Modelyo
 :Timeline: Under 3 weeks (Solo Engineering Sprint)
 :Core Technologies: OpenStack, Google Cloud Platform (GCP VPC), OpenTofu, CentOS Stream 10, Advanced Linux Routing
 

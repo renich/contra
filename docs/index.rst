@@ -38,6 +38,10 @@ Documentation Index
    
    Verified telemetry dispatch: 326 commits authored, micros microkernel hardening, Crystal v1.21.0 modernizations, and Contra platform deployment.
 
+#. `Project Changelog <../CHANGELOG.rst>`_
+   
+   Versioned history of services, case studies, automation tooling, and operational protocols following Keep a Changelog and SemVer.
+
 Operational Primitives
 ======================
 

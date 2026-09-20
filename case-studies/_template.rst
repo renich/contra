@@ -1,9 +1,9 @@
 =====================================
-Case Study: [Project / System Title]
+Case Study: [Project/System Title]
 =====================================
 
-:Role: Principal Systems Architect / Lead SRE
-:Client / Context: [Industry / Stage / Open Source]
+:Role: Principal Systems Architect/Lead SRE
+:Client/Context: [Industry/Stage/Open Source]
 :Timeline: [Duration]
 :Core Technologies: [e.g. Linux, SELinux, Podman, GitLab CI, Crystal, Go, Ansible]
 

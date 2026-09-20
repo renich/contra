@@ -5,7 +5,7 @@ Enterprise RPM Packaging, GPG Signing & Automated DNF Repositories
 :Format: Fixed-Scope Engineering Sprint
 :Price: $4,000 USD (Fixed Price)
 :Timeline: 1 week
-:Target Platform: Fedora / RHEL 8/9/10 / CentOS Stream / Rocky Linux / AlmaLinux
+:Target Platform: Fedora/RHEL 8/9/10/CentOS Stream/Rocky Linux/AlmaLinux
 :Core Technologies: RPM Spec, rpmbuild, Mock, Koji, GPG/OpenPGP, createrepo_c, Nginx/Caddy, rsync, GitLab CI/GitHub Actions
 
 Executive Overview
@@ -37,7 +37,7 @@ Core Deliverables
 --------------------------------------------
 
 * Automated build configuration files for Mock enabling clean-room chroot builds across target distributions and architectures (x86_64, aarch64).
-* CI/CD automation pipeline (GitLab CI / GitHub Actions) triggering automated package builds, static analysis (rpmlint), and artifact validation upon git tag creation.
+* CI/CD automation pipeline (GitLab CI/GitHub Actions) triggering automated package builds, static analysis (rpmlint), and artifact validation upon git tag creation.
 * Build isolation eliminating non-deterministic compiler artifacts and host configuration bleed.
 
 3. Cryptographic GPG Signing Architecture

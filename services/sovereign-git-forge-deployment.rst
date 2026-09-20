@@ -5,7 +5,7 @@ Sovereign Git Forge & CI/CD Runner Platform Deployment
 :Format: Fixed-Scope Engineering Sprint
 :Price: $4,000 USD (Fixed Price)
 :Timeline: 1–2 weeks
-:Target Platform: CentOS Stream 10 / Red Hat Enterprise Linux / Fedora Server
+:Target Platform: CentOS Stream 10/Red Hat Enterprise Linux/Fedora Server
 :Core Technologies: Forgejo, Forgejo Runner (Act Runner), Podman Quadlets, PostgreSQL, Caddy, SELinux
 
 Executive Overview

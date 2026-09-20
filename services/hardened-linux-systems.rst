@@ -2,7 +2,7 @@
 Service: Hardened Linux & Container Infrastructure
 ==================================================
 
-:Pricing Model: Fixed Scope / Milestone-based ($3,500 – $8,000)
+:Pricing Model: Fixed Scope/Milestone-based ($3,500 – $8,000)
 :Turnaround: 2 to 3 weeks
 :Delivery Vehicle: Infrastructure-as-Code (Ansible/systemd Quadlets), SELinux Policies, Verification Test Suite
 
@@ -38,7 +38,7 @@ PKI, TLS & Secret Hygiene
 Reproducible OS Images & RPM Packaging
 --------------------------------------
 
-* Declarative system image generation (mkosi, Unified Kernel Images / UKIs).
+* Declarative system image generation (mkosi, Unified Kernel Images/UKIs).
 * Custom RPM packaging for internal binaries following strict Fedora/EPEL packaging standards.
 
 Deliverables

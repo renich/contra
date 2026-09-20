@@ -1,8 +1,8 @@
-======================================================
-Service: Fractional Principal SRE / Platform Architect
-======================================================
+====================================================
+Service: Fractional Principal SRE/Platform Architect
+====================================================
 
-:Pricing Model: Weekly / Monthly Retainer ($2,000/week or $7,500/month)
+:Pricing Model: Weekly/Monthly Retainer ($2,000/week or $7,500/month)
 :Commitment: 10–15 hours/week of high-leverage advisory, architecture review, and tier-3 escalation
 :Delivery Vehicle: Async architecture reviews, PR reviews, SRE guidance, and monthly roadmap steering
 

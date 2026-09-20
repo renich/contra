@@ -3,7 +3,7 @@ Enterprise Cloud Migration: 4,500 Instances to OpenStack on OpenShift
 ==========================================================================
 
 :Role: Principal Cloud Infrastructure Architect & Migration Lead
-:Client / Context: ADIP (Digital Agency for Public Innovation, Government of Mexico City)
+:Client/Context: ADIP (Digital Agency for Public Innovation, Government of Mexico City)
 :Timeline: 6 weeks execution
 :Core Technologies: Red Hat OpenStack Services on OpenShift (RHOSO 18), Red Hat Ceph Storage (Ceph 9), RHOSP 16.2, Bash, Python, GNU Make, ``os-migrate``
 

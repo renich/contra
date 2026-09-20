@@ -5,7 +5,7 @@ Contra Model Context Protocol (MCP) Integration Guide
 :Author: René (Rénich) Bon Ćirić & Antigravity AI
 :Date: 2026-09-19
 :Endpoint: ``https://contra.com/mcp``
-:Protocol: Model Context Protocol (Hosted Remote HTTP / SSE)
+:Protocol: Model Context Protocol (Hosted Remote HTTP/SSE)
 
 .. contents:: Table of Contents
    :depth: 2
@@ -21,7 +21,7 @@ Endpoint & Authentication Specifications
 ========================================
 
 * **Server URL**: ``https://contra.com/mcp``
-* **Transport**: Remote Hosted Streamable HTTP / Server-Sent Events (SSE)
+* **Transport**: Remote Hosted Streamable HTTP/Server-Sent Events (SSE)
 * **Auth Protocol**: OAuth 2.0 Protected Resource (Bearer token)
 * **Resource Metadata**: ``https://contra.com/.well-known/oauth-protected-resource/mcp``
 * **Authorization Server**: ``https://contra.com/api``
@@ -94,8 +94,8 @@ Add the server configuration to ``~/.cursor/mcp.json`` or ``mcp_config.json``:
      }
    }
 
-Antigravity / Gemini CLI Configuration
---------------------------------------
+Antigravity/Gemini CLI Configuration
+------------------------------------
 
 Configure the remote SSE endpoint within your Antigravity MCP settings:
 

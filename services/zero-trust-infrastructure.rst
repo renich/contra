@@ -5,7 +5,7 @@ Zero-Trust Remote Access & Identity-Aware Architecture
 :Format: Fixed-Scope Engineering Sprint
 :Price: $4,500 USD (Fixed Price)
 :Timeline: 2 weeks
-:Target Platform: CentOS Stream 10 / RHEL 10 / WireGuard / Caddy
+:Target Platform: CentOS Stream 10/RHEL 10/WireGuard/Caddy
 :Core Technologies: Identity-Aware Proxy (IAP), WireGuard, mutual TLS (mTLS), OAuth2/OIDC, SELinux, firewalld
 
 Executive Overview
