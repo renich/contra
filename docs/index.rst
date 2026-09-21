@@ -42,6 +42,10 @@ Documentation Index
    
    Technical engineering teardown: 35% GCP cost reduction, zombie SSD/snapshot remediation, empirical p99 rightsizing, and zero-downtime CentOS Stream 10 upgrade.
 
+#. `Forensic Engineering Posts & Dispatch Catalog <posts/index.rst>`_
+   
+   Curated problem-aware teardowns targeting unrecognized infrastructure risks (HAProxy SPOF, DB indexing, Root CAs, custom immutable OS, zero trust).
+
 #. `Project Changelog <../CHANGELOG.rst>`_
    
    Versioned history of services, case studies, automation tooling, and operational protocols following Keep a Changelog and SemVer.

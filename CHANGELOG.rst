@@ -19,6 +19,11 @@ Added (v1.1.0)
    * Documented full teardown in `docs/community-post-finops-advantagemls.rst <docs/community-post-finops-advantagemls.rst>`_ and indexed in `docs/index.rst <docs/index.rst>`_.
    * Authored `scripts/publish-finops-post.py <scripts/publish-finops-post.py>`_ coordinating Cloudinary direct multipart upload and Relay GraphQL mutations.
 
+* **Contra Community Forensic Engineering Post Vault (8 Posts)**:
+   * Authored initial vault of 8 problem-aware architectural teardowns targeting unrecognized infrastructure liabilities in `docs/posts/ <docs/posts/>`_ and indexed in `docs/posts/index.rst <docs/posts/index.rst>`_.
+   * Topics include: The Single HAProxy Illusion, Multi-Tenant Database Indexing/Load Average > 100, Zombie Cloud Storage Drains, Enterprise Root CA/Sub-CA Architecture, Custom Immutable Linux with mkosi/UKI, SSH Key Sprawl & FreeIPA, Kubernetes Over-Engineering vs Podman Quadlets, and Perimeter VPN Ransomware Risks.
+   * Engineered stateful automated dispatch suite (`scripts/dispatch-forensic-post.py <scripts/dispatch-forensic-post.py>`_ and `scripts/dispatch-forensic-post.bash <scripts/dispatch-forensic-post.bash>`_) maintaining publication queues, automated Cloudinary banner uploads, and Relay GraphQL execution.
+
 Changed (v1.1.0)
 ----------------
 
