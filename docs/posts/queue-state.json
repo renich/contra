@@ -1,0 +1,12 @@
+{
+  "published": {
+    "post-01-haproxy-single-point-of-failure.rst": {
+      "title": "The Single HAProxy Illusion: Why Your Load Balancer Isn't Actually High Availability",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc4MTkzXQ==",
+      "slug": "RM0FhBIG",
+      "url": "https://contra.com/community/RM0FhBIG",
+      "published_at": "2026-09-21T11:44:01.713680"
+    }
+  },
+  "queue_order": []
+}

@@ -60,3 +60,51 @@ Forensic Post Catalog
    * *Target Service*: Zero-Trust Remote Access & Identity-Aware Architecture
    * *Problem Domain*: Perimeter VPN appliances, lateral network movement from infected laptops, Identity-Aware Proxies (IAP), WireGuard micro-segmentation.
    * *Attached Banner*: ``assets/banners/service-zero-trust.jpg``
+
+#. `Post 09: Broadcom License Shock: Why VMware Migrations Don't Have to Be High-Risk <post-09-vmware-broadcom-kvm-rescue.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Broadcom license price hikes, non-destructive wave migrations, VirtIO driver parity, standard KVM/QEMU and Ceph.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 10: Alert Fatigue Kills SREs: The 4 Golden Signals vs 300 Noisy Slack Pings <post-10-alert-fatigue-golden-signals.rst>`_
+   
+   * *Target Service*: Production Observability & SRE Telemetry Platform
+   * *Problem Domain*: Alert fatigue, Slack alert noise, Multi-Window SLO burn rates, Four Golden Signals (Latency, Traffic, Errors, Saturation).
+   * *Attached Banner*: ``assets/banners/service-observability.jpg``
+
+#. `Post 11: Why Clocks Drift and Break Your Distributed Database: The Chrony Stratum-1 Fix <post-11-clock-drift-distributed-databases.rst>`_
+   
+   * *Target Service*: Core Sovereign Network Services: BIND9 DNSSEC, Kea DHCP & Chrony NTP
+   * *Problem Domain*: Virtualization clock skew, Raft consensus split-brains, Kerberos ticket timeouts, Chrony Stratum-1 PPS discipline.
+   * *Attached Banner*: ``assets/banners/service-core-network.jpg``
+
+#. `Post 12: The Hidden Vulnerability in Your DNS: Why Split-Horizon BIND9 & DNSSEC Are Mandatory <post-12-dns-spoofing-bind9-dnssec.rst>`_
+   
+   * *Target Service*: Core Sovereign Network Services: BIND9 DNSSEC, Kea DHCP & Chrony NTP
+   * *Problem Domain*: DNS cache poisoning, split-horizon view isolation, automated DNSSEC inline KASP signing, TSIG dynamic updates.
+   * *Attached Banner*: ``assets/banners/service-core-network.jpg``
+
+#. `Post 13: Email Deliverability Hell: How to Achieve a 10/10 Score Without SaaS Extortion <post-13-email-deliverability-exu-suite.rst>`_
+   
+   * *Target Service*: Sovereign Enterprise Mail Server & exu Suite Deployment
+   * *Problem Domain*: SaaS email taxes ($30/user/mo), automated RSA-2048 DKIM signing, DMARC/SPF compliance, exu Suite (Crystal), mTLS SPA.
+   * *Attached Banner*: ``assets/banners/service-exu-mail.jpg``
+
+#. `Post 14: The Danger of Running Docker as Root on Production Bare Metal <post-14-docker-root-daemon-vulnerability.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Root Docker daemon socket security liabilities, container breakout risks, rootless Podman user namespaces, SELinux :z/:Z.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+#. `Post 15: The Chaos of Manual Software Installs: Enterprise RPM Packaging & GPG Signing <post-15-manual-installs-rpm-dnf-repos.rst>`_
+   
+   * *Target Service*: Enterprise RPM Packaging, GPG Signing & Automated DNF Repositories
+   * *Problem Domain*: Manual binary deployment chaos, missing dependency tracking, clean-room Mock chroots, 4096-bit GPG signing, createrepo_c.
+   * *Attached Banner*: ``assets/banners/service-rpm-dnf.jpg``
+
+#. `Post 16: Why Most "AI Agents" Fail in Production: Probabilistic Scripts vs Deterministic Harnesses <post-16-ai-agents-deterministic-mcp-harness.rst>`_
+   
+   * *Target Service*: Autonomous AI & Agent Workflow Integration
+   * *Problem Domain*: Fragile LLM wrappers, hallucinated tool calls, Model Context Protocol (MCP) schemas, role-separated multi-agent pipelines.
+   * *Attached Banner*: ``assets/banners/service-ai-agent.jpg``
