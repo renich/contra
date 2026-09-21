@@ -8,11 +8,30 @@ The format is based on `Keep a Changelog <https://keepachangelog.com/en/1.0.0/>`
 
 Formatting Standard: All documentation strictly follows Sphinx reStructuredText conventions with zero spaces around forward slashes (``word/word``).
 
+Version 1.1.0 (2026-09-21)
+==========================
+
+Added (v1.1.0)
+--------------
+
+* **AdvantageMLS FinOps Technical Teardown on Contra Community**:
+   * Published an authoritative engineering teardown post live to Contra Community feed (`rSXUOJZe <https://contra.com/community/rSXUOJZe>`_) detailing the 35% GCP cost reduction ($45,000+/year) and zero-downtime CentOS Stream 10 upgrade.
+   * Documented full teardown in `docs/community-post-finops-advantagemls.rst <docs/community-post-finops-advantagemls.rst>`_ and indexed in `docs/index.rst <docs/index.rst>`_.
+   * Authored `scripts/publish-finops-post.py <scripts/publish-finops-post.py>`_ coordinating Cloudinary direct multipart upload and Relay GraphQL mutations.
+
+Changed (v1.1.0)
+----------------
+
+* **Catalog-Wide Deliverables Standardization Across All 12 Specialist Services**:
+   * Standardized all 12 remaining specialist productized services on Contra via `scripts/update-specialist-services.py <scripts/update-specialist-services.py>`_.
+   * Populated structured deliverables arrays (5 explicit deliverables per service) and rich-text ``### Tangible Engineering Deliverables`` blocks across the entire 16-service catalog.
+   * Standardized services include: Hardened Linux & Containers, Autonomous AI & Agents, Sovereign Git Forge & CI/CD, HA Database Clusters, Zero-Trust Remote Access, SRE Observability Platform, Sovereign Enterprise Mail (exu), Enterprise RPM & DNF Repos, Enterprise FreeIPA HA & PKI, High-Availability Ingress (HAProxy/Caddy), Custom Immutable Linux (mkosi/UKI), and Core Sovereign Network Services (BIND9/Kea/Chrony).
+
 Version 1.0.0 (2026-09-19)
 ==========================
 
-Added
------
+Added (v1.0.0)
+--------------
 
 * **Productized Enterprise Services Catalog**: Published 16 fixed-scope architecture packages ($3,000–$6,500) and fractional advisory retainers ($2,000/week or $7,500/month):
    * `Infrastructure & Cloud Architecture Audit <services/infrastructure-architecture-audit.rst>`_
@@ -53,8 +72,8 @@ Added
 
 * **Proposal & Intake Tooling**: Authored `proposals/intake-rubric.rst <proposals/intake-rubric.rst>`_, `proposals/sow-template.rst <proposals/sow-template.rst>`_, and `clients/_template/ <clients/_template/>`_.
 
-Changed
--------
+Changed (v1.0.0)
+----------------
 
 * Claimed and synchronized custom Contra handle `@evalinux <https://contra.com/evalinux>`_, updating profile essentials and identity across documentation and CLI automation.
 * Populated complete public profile bio with 20+ year enterprise track record (ADIP, AdvantageMLS, Modelyo, CloudSigma, Grupo QUID) and 6 verified authority links (LinkedIn, X/Twitter, GitLab, EVALinux, Blog, MxOS).

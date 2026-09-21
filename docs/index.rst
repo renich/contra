@@ -38,6 +38,10 @@ Documentation Index
    
    Verified telemetry dispatch: 326 commits authored, micros microkernel hardening, Crystal v1.21.0 modernizations, and Contra platform deployment.
 
+#. `Community Teardown: AdvantageMLS GCP FinOps ($45k+/Year) <community-post-finops-advantagemls.rst>`_
+   
+   Technical engineering teardown: 35% GCP cost reduction, zombie SSD/snapshot remediation, empirical p99 rightsizing, and zero-downtime CentOS Stream 10 upgrade.
+
 #. `Project Changelog <../CHANGELOG.rst>`_
    
    Versioned history of services, case studies, automation tooling, and operational protocols following Keep a Changelog and SemVer.
