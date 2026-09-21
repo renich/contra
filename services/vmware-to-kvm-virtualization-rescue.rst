@@ -92,7 +92,7 @@ Engagement Process
    Migrate non-production workloads, verify VirtIO drivers, and benchmark differential sync speeds.
 
 #. **Phase 4: Production Phased Cutover (Day 11–15)**:
-   Execute wave migrations during planned windows with live validation and verified fallback checkpoints.
+   Execute wave migrations during planned windows with live validation and documented fallback checkpoints.
 
 #. **Phase 5: Operational Delivery & Admin Training (Day 16–18)**:
    Deliver architecture runbooks, verify automated backups, and conduct hands-on training for client sysadmins.

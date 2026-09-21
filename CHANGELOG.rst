@@ -63,6 +63,7 @@ Changed
 * Hardened and restructured the 4 flagship Gateway Services (Infrastructure Audit, FinOps Sprint, VMware Virtualization Rescue, Fractional SRE) on Contra:
    * Replaced charged VMware copy with calm, enterprise-grade opening focusing on pilot validation and rollback checkpoints.
    * Qualified FinOps savings claims, anchoring directly in the AdvantageMLS $45,000+/year case study while framing future targets as audit milestones.
+   * Refined service copy to eliminate platform-verification ambiguity ("verified outcomes" -> "production outcomes documented in our linked case studies").
    * Populated explicit structured deliverables arrays and rich-text deliverable blocks across all 4 gateway services.
 * Added `scripts/apply-portfolio-metadata.py <scripts/apply-portfolio-metadata.py>`_ and `scripts/update-gateway-services.py <scripts/update-gateway-services.py>`_ for deterministic MCP catalog synchronization.
 * Hardened repository documentation formatting standards across all `.rst` files, eliminating spaces around forward slashes (``word/word``) and validating clean compilation via ``rstcheck``.

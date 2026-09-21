@@ -13,7 +13,7 @@ Executive Overview
 
 Eliminate cloud infrastructure waste, rightsize overprovisioned workloads, and establish reproducible cost governance without compromising system performance or reliability.
 
-Backed by verified real-world outcomes (including cutting AdvantageMLS's annual Google Cloud Platform spend by **$45,000+** as documented in our case study), we execute a targeted, 2-week engineering sprint analyzing p99 utilization metrics, eliminating idle and orphaned cloud resources, re-architecting expensive network data egress, and converting legacy infrastructure into modular, drift-controlled **OpenTofu** code.
+Backed by production outcomes documented in our linked case studies (including cutting AdvantageMLS's annual Google Cloud Platform spend by **$45,000+**), we execute a targeted, 2-week engineering sprint analyzing p99 utilization metrics, eliminating idle and orphaned cloud resources, re-architecting expensive network data egress, and converting legacy infrastructure into modular, drift-controlled **OpenTofu** code.
 
 Why Cloud Cost Optimization?
 ============================

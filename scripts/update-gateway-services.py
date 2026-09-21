@@ -79,7 +79,7 @@ We deliver a battle-tested, non-destructive migration pathway from VMware vSpher
 ### Tangible Engineering Deliverables
 * **Pre-Migration Workload & Sizing Audit**: Complete VM inventory assessment, sizing matrix, CPU/memory overcommit analysis, and VirtIO compatibility report.
 * **Hardened KVM Hypervisor Fleet**: Production-ready CentOS Stream 10 host cluster with bonded 10G/25G networking (LACP), tuned KVM/libvirt, and SELinux Enforcing confinement.
-* **Pilot Validation & Non-Destructive Wave Migration**: Differential block sync and migration execution with cold backup preservation and verified rollback procedures.
+* **Pilot Validation & Non-Destructive Wave Migration**: Differential block sync and migration execution with cold backup preservation and documented rollback procedures.
 * **Systems Operations Runbook**: Step-by-step documentation covering VM provisioning, live migration, snapshotting, and disaster recovery.
 * **Automated Backup Integration & Admin Workshop**: Retention-policy backup pipelines and a hands-on knowledge transfer session for your systems administrators.""",
         "deliverables": [
@@ -93,7 +93,7 @@ We deliver a battle-tested, non-destructive migration pathway from VMware vSpher
             },
             {
                 "title": "Pilot Validation & Phased Migration",
-                "description": "Differential block sync and wave migration execution with cold backup preservation and verified rollback procedures."
+                "description": "Differential block sync and wave migration execution with cold backup preservation and documented rollback procedures."
             },
             {
                 "title": "Systems Operations Runbook",
@@ -110,7 +110,7 @@ We deliver a battle-tested, non-destructive migration pathway from VMware vSpher
         "title": "Cloud FinOps & Infrastructure Cost Optimization Sprint",
         "description": """Eliminate cloud infrastructure waste, rightsize overprovisioned workloads, and establish reproducible cost governance without compromising system performance or reliability.
 
-Backed by verified real-world outcomes (including cutting AdvantageMLS's annual Google Cloud Platform spend by $45,000+ as documented in our case study), we execute a targeted 2-week engineering sprint analyzing p99 utilization metrics, eliminating idle resources, and optimizing data egress.
+Backed by production outcomes documented in our linked case studies (including cutting AdvantageMLS's annual Google Cloud Platform spend by $45,000+), we execute a targeted 2-week engineering sprint analyzing p99 utilization metrics, eliminating idle resources, and optimizing data egress.
 
 ### Targeted Focus Areas
 * **Architectural Rightsizing**: We do not merely cut instance sizes blindly; we analyze real-world p99 CPU, memory, and disk IOPS utilization to rightsize machine families safely.
@@ -123,7 +123,7 @@ Backed by verified real-world outcomes (including cutting AdvantageMLS's annual 
 * **Prioritized Savings Opportunity Matrix**: Data-backed roadmap itemizing immediate low-risk reductions and architectural optimizations with projected ROI.
 * **CDN Edge & Workload Optimization**: Implemented cache rules, storage lifecycle policies, and compute rightsizing across staging and production environments.
 * **Modular OpenTofu IaC Repository**: Clean, drift-controlled OpenTofu modules codifying the optimized infrastructure with automated budget alerting policies.
-* **Executive Financial Handover Report**: Verified before-and-after burn-rate verification report, runbook documentation, and 45-minute leadership debrief.""",
+* **Executive Financial Handover Report**: Comparative before-and-after burn-rate report, runbook documentation, and 45-minute leadership debrief.""",
         "deliverables": [
             {
                 "title": "Cloud Spend & Resource Audit",
@@ -143,7 +143,7 @@ Backed by verified real-world outcomes (including cutting AdvantageMLS's annual 
             },
             {
                 "title": "Executive Financial Handover Report",
-                "description": "Verified before-and-after burn-rate verification report, runbook documentation, and 45-minute leadership debrief."
+                "description": "Comparative before-and-after burn-rate report, runbook documentation, and 45-minute leadership debrief."
             }
         ]
     },
