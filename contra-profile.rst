@@ -3,7 +3,7 @@ Contra.com Profile & Positioning Master
 =======================================
 
 :Author: René Bon Ćirić (Rénich)
-:Role: Principal Infrastructure Architect | SRE & Platform Lead | RHCE
+:Role: Principal Cloud Architect | OpenStack, KVM & SRE | RHCE
 :Location: Ixtlahuacán de los Membrillos, Jalisco, México (Remote Worldwide)
 :Email: renich@evalinux.com
 :Contra: https://contra.com/evalinux
@@ -19,7 +19,7 @@ Profile Essentials
 
 :Display Name: René (Rénich) Bon Ćirić
 :Contra Handle: @evalinux (https://contra.com/evalinux)
-:Professional Title: Principal Infrastructure Architect | SRE & Platform Lead
+:Professional Title: Principal Cloud Architect | OpenStack, KVM & SRE | RHCE
 :Platform Model: Productized milestones & fractional advisory retainers
 :Advisory Benchmark: $150 – $225/hr
 :Positioning: High-leverage architecture, hardened Linux/container platforms, zero-trust infrastructure, scalable CI/CD pipelines, and autonomous agent systems.
@@ -27,10 +27,10 @@ Profile Essentials
 Headlines & Taglines
 ====================
 
-Primary Headline (Recommended)
-------------------------------
+Primary Headline (Live on Contra)
+---------------------------------
 
-**Principal Infrastructure Architect | SRE & Platform Lead | RHCE**
+**Principal Cloud Architect | OpenStack, KVM & SRE | RHCE**
 
 Specialization Alternatives
 ---------------------------
@@ -72,26 +72,38 @@ Featured Portfolio Projects
 
 #. `Enterprise Cloud Migration: 4,500 Instances to OpenStack on OpenShift <case-studies/adip-openstack-openshift-migration.rst>`_
    
+   * *Roles*: Cloud Infrastructure Architect, DevOps Engineer, Technical Lead
+   * *Industries*: Government & Public Administration
+   * *Timeline*: 2025-12-01 to 2026-04-30
    * *Outcome*: 80% labor hour reduction; 4,500 instances migrated in under 6 weeks with zero data loss.
-   * *Skills*: OpenStack, OpenShift, Ceph, Bash, Python, GNU Make, ``os-migrate``.
+   * *Skills*: OpenStack, OpenShift, Ceph, Bash, Python
    * *Contra Live Link*: https://contra.com/p/MlPbONqF-enterprise-cloud-migration-4500-instances-to-open-stack
 
 #. `$45k/Year Cloud Cost Optimization & Zero-Downtime OS Modernization <case-studies/advantagemls-gcp-cost-optimization.rst>`_
    
+   * *Roles*: Cloud Infrastructure Architect, DevOps Engineer, Platform Engineer
+   * *Industries*: Real Estate
+   * *Timeline*: 2018-01-01 to 2026-09-01
    * *Outcome*: 35% sustained drop in monthly GCP spend; 100% service uptime during major OS upgrade.
-   * *Skills*: Google Cloud Platform, OpenTofu, Terraform, CentOS Stream 10, CDN Edge Caching.
+   * *Skills*: Google Cloud Platform, OpenTofu, Terraform, CentOS Stream 10, Linux
    * *Contra Live Link*: https://contra.com/p/6ZNWPseo-dollar45kyr-cloud-cost-optimization-and-zero-downtime-os-upgrade
 
 #. `High-Availability OpenStack Control Plane on Google Cloud Platform <case-studies/modelyo-openstack-on-gcp.rst>`_
    
+   * *Roles*: Cloud Infrastructure Architect, Consultant, Systems Engineer
+   * *Industries*: Computer Software, IT Infrastructure
+   * *Timeline*: 2025-11-01 to 2025-12-31
    * *Outcome*: Solved GCP SDN L2/L3 routing mismatch; deployed HA control plane solo in 3 weeks, saving $80k.
-   * *Skills*: OpenStack, GCP VPC, OpenTofu, CentOS Stream 10, Advanced Linux Routing.
+   * *Skills*: OpenStack, Google Cloud Platform, OpenTofu, CentOS Stream 10, Linux
    * *Contra Live Link*: https://contra.com/p/YMEcRWYm-ha-open-stack-control-plane-on-google-cloud-platform
 
 #. `Global Virtualization Scaling to 150,000+ Tenant VMs & S3 Storage <case-studies/cloudsigma-global-kvm-scaling.rst>`_
    
+   * *Roles*: Cloud Infrastructure Architect, DevOps Engineer, Systems Engineer
+   * *Industries*: IT Infrastructure, Telecommunications
+   * *Timeline*: 2015-04-01 to 2021-07-31
    * *Outcome*: 150k+ VMs across 10 datacenters at 99.95% uptime; boosted S3 storage throughput by 40%.
-   * *Skills*: KVM/QEMU, Libvirt, Podman, Minio (S3), SELinux, Puppet, Linux Kernel Networking.
+   * *Skills*: KVM, Ceph, Linux, Podman, Puppet
    * *Contra Live Link*: https://contra.com/p/2YFqb7UL-scaling-global-virtualization-to-150k-v-ms-and-s3-storage
 
 

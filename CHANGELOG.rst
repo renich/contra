@@ -58,4 +58,8 @@ Changed
 
 * Claimed and synchronized custom Contra handle `@evalinux <https://contra.com/evalinux>`_, updating profile essentials and identity across documentation and CLI automation.
 * Populated complete public profile bio with 20+ year enterprise track record (ADIP, AdvantageMLS, Modelyo, CloudSigma, Grupo QUID) and 6 verified authority links (LinkedIn, X/Twitter, GitLab, EVALinux, Blog, MxOS).
+* Optimized profile headline to ``Principal Cloud Architect | OpenStack, KVM & SRE | RHCE``, maximizing keyword density while preserving executive seniority and RHCE certification.
+* Populated multi-role taxonomy titles, industry categories, and historical date ranges across all 4 live flagship portfolio projects via automated MCP prepare/confirm pipelines, populating Contra's derived profile skills and SEO discovery tags.
+* Added `scripts/apply-portfolio-metadata.py <scripts/apply-portfolio-metadata.py>`_ for deterministic portfolio project metadata synchronization.
 * Hardened repository documentation formatting standards across all `.rst` files, eliminating spaces around forward slashes (``word/word``) and validating clean compilation via ``rstcheck``.
+
