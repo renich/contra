@@ -10,10 +10,12 @@ import glob
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 from datetime import datetime
 import importlib.util
+from typing import Optional
 
 spec = importlib.util.spec_from_file_location("contra_community", "scripts/contra-community.py")
 cc = importlib.util.module_from_spec(spec)
@@ -21,6 +23,21 @@ spec.loader.exec_module(cc)
 
 STATE_FILE = "docs/posts/queue-state.json"
 POSTS_DIR = "docs/posts"
+
+
+def send_desktop_notification(title: str, message: str, icon_path: Optional[str] = None):
+    try:
+        cmd = [
+            "notify-send",
+            "-u", "normal",
+            "-a", "Contra Dispatcher",
+        ]
+        if icon_path and os.path.exists(icon_path):
+            cmd.extend(["-i", os.path.abspath(icon_path)])
+        cmd.extend([title, message])
+        subprocess.run(cmd, check=False)
+    except Exception as e:
+        print(f"[!] Warning: Desktop notification failed: {e}", file=sys.stderr)
 
 
 def load_state() -> dict:
@@ -126,6 +143,13 @@ def publish_file(file_path: str) -> dict:
         "published_at": datetime.now().isoformat()
     }
     save_state(state)
+
+    send_desktop_notification(
+        title="🚀 Contra Post Published",
+        message=f"{post_data['title']}\n{url}",
+        icon_path=post_data.get("banner")
+    )
+
     return state["published"][base_name]
 
 
