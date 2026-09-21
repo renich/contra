@@ -29,6 +29,10 @@ Added (v1.1.0)
 Changed (v1.1.0)
 ----------------
 
+* **Contra Community Topic Taxonomy Alignment**:
+   * Probed live Contra community topic routing to demarcate valid 200 OK topic slugs from 404 dead slugs.
+   * Audited and aligned all post hashtags across `docs/posts/post-*.rst <docs/posts/>`_ to verified 200 OK topic slugs (`#infrastructure`, `#sre`, `#devops`, `#cloud`, `#security`, `#cybersecurity`, `#database`, `#postgresql`, `#mariadb`, `#docker`, `#kubernetes`, `#networking`, `#finops`, `#linux`, `#backend`, `#architecture`, `#cloudarchitecture`, `#identitymanagement`, `#operatingsystems`, `#packaging`, `#fedora`, `#email`, `#privacy`, `#dns`, `#ai`, `#aiagents`, `#mcp`, `#llm`, `#softwareengineering`), eliminating orphaned 404 tags.
+
 * **Catalog-Wide Deliverables Standardization Across All 12 Specialist Services**:
    * Standardized all 12 remaining specialist productized services on Contra via `scripts/update-specialist-services.py <scripts/update-specialist-services.py>`_.
    * Populated structured deliverables arrays (5 explicit deliverables per service) and rich-text ``### Tangible Engineering Deliverables`` blocks across the entire 16-service catalog.
