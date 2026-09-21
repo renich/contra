@@ -31,4 +31,4 @@ Transform your software distribution into reproducible, immutable RPM artifacts.
 Deploy automated RPM and DNF packaging pipelines with our 1-week Sprint on Contra:
 https://contra.com/s/2sXQBYAB-enterprise-rpm-packaging-gpg-signing-and-automated-dnf-repositories
 
-#Linux #RPM #Packaging #DevOps #SRE #Fedora #RHEL #Sysadmin #Automation
+#Packaging #Fedora #Automation #Infrastructure #Linux #DevOps #SRE #Architecture

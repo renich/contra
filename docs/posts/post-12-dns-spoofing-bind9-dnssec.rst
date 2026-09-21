@@ -31,4 +31,4 @@ Secure the root of your network.
 Deploy resilient core infrastructure with our 1-week Core Sovereign Network Services Sprint on Contra:
 https://contra.com/s/mrP3E36W-core-sovereign-network-services-bind9-dnssec-kea-dhcp-and-chrony-ntp
 
-#DNS #DNSSEC #BIND9 #Networking #CyberSecurity #Linux #Sysadmin #Infrastructure
+#DNS #Networking #CyberSecurity #Security #Infrastructure #Linux #DevOps #SRE

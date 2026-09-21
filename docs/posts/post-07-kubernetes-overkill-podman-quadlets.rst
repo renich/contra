@@ -29,4 +29,4 @@ Stop paying a 40% complexity tax for infrastructure you don't need.
 Harden your container platform with our 2-week Hardened Linux & Container Infrastructure Sprint on Contra:
 https://contra.com/s/Xbg7ALqN-hardened-linux-and-container-infrastructure
 
-#Kubernetes #Docker #Podman #Systemd #Linux #DevOps #SRE #Containers #Architecture
+#Docker #Kubernetes #Infrastructure #Architecture #Linux #DevOps #SRE #Performance

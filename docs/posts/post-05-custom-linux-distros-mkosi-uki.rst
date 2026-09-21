@@ -29,4 +29,4 @@ Stop patching snowflake servers. Deploy mathematically verified, immutable Linux
 Engineer your custom immutable Linux platform with our 2-week Sprint on Contra:
 https://contra.com/s/NNM66Akb-custom-linux-distribution-and-immutable-os-engineering-mkosi-and-uki
 
-#Linux #Systemd #mkosi #UKI #SecureBoot #Infrastructure #DevOps #Security #OperatingSystems
+#Linux #OperatingSystems #Security #Infrastructure #Architecture #DevOps #SRE #Automation

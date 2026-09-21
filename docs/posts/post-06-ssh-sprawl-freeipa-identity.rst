@@ -28,4 +28,4 @@ Stop managing SSH keys like it's 2005.
 Centralize your Linux fleet access with our 2-week Enterprise FreeIPA HA & PKI Sprint on Contra:
 https://contra.com/s/ALrNLqlg-enterprise-free-ipa-ha-and-centralized-pkica-infrastructure
 
-#Security #Linux #DevOps #SRE #FreeIPA #IdentityManagement #AccessControl #Sysadmin
+#Security #CyberSecurity #IdentityManagement #Infrastructure #Linux #DevOps #SRE #Automation

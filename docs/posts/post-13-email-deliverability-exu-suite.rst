@@ -31,4 +31,4 @@ Retain complete legal and data sovereignty over your executive correspondence.
 Deploy sovereign enterprise email with our 1-week Sprint on Contra:
 https://contra.com/s/vRLNmF6g-sovereign-enterprise-mail-server-and-exu-suite-deployment
 
-#Email #SovereignTech #Privacy #Linux #DevOps #Exim #Dovecot #CrystalLang #Sysadmin
+#Email #Privacy #Networking #Security #Infrastructure #Linux #DevOps #SRE

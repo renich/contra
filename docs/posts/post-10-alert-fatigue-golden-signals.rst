@@ -35,4 +35,4 @@ Eliminate alert fatigue and restore peace of mind.
 Deploy our 1–2 week Production Observability & SRE Telemetry Platform on Contra:
 https://contra.com/s/r6k2QLPl-production-observability-and-sre-telemetry-platform
 
-#Observability #Prometheus #Grafana #SRE #DevOps #Monitoring #Linux #Alerting
+#Observability #Prometheus #Grafana #Monitoring #Infrastructure #Linux #DevOps #SRE

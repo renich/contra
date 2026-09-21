@@ -28,4 +28,4 @@ Stop debugging expired certificates during outages. Deploy an automated private 
 Deploy your sovereign PKI with our 2-week Enterprise FreeIPA HA & Centralized PKI/CA Sprint on Contra:
 https://contra.com/s/ALrNLqlg-enterprise-free-ipa-ha-and-centralized-pkica-infrastructure
 
-#Security #PKI #Certificates #TLS #mTLS #Linux #DevOps #SRE #Cryptography
+#Security #CyberSecurity #Cryptography #Infrastructure #Linux #DevOps #SRE #Architecture

@@ -30,4 +30,4 @@ Don't let silent clock drift corrupt your state.
 Deploy hardened core network services with our 1-week Core Sovereign Network Services Sprint on Contra:
 https://contra.com/s/mrP3E36W-core-sovereign-network-services-bind9-dnssec-kea-dhcp-and-chrony-ntp
 
-#NTP #Networking #Chrony #DistributedSystems #Database #Linux #SRE #Infrastructure
+#Networking #Database #Infrastructure #Architecture #Performance #Linux #DevOps #SRE

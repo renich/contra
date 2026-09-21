@@ -32,4 +32,4 @@ Stop giving every remote laptop full access to your internal network.
 Modernize your remote access with our 2-week Zero-Trust Remote Access Architecture Sprint on Contra:
 https://contra.com/s/QocPNgeg-zero-trust-remote-access-and-identity-aware-architecture
 
-#CyberSecurity #ZeroTrust #WireGuard #DevOps #SRE #Linux #NetworkSecurity #Infosec
+#CyberSecurity #Infosec #Security #Networking #Infrastructure #Linux #DevOps #SRE

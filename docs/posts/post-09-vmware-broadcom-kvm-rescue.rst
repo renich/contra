@@ -29,4 +29,4 @@ Stop paying a 300% hypervisor tax out of fear.
 Migrate with confidence using our VMware Virtualization Rescue Sprint on Contra:
 https://contra.com/s/FocA2qgU-v-mware-virtualization-rescue-sovereign-kvm-and-ceph-migration
 
-#VMware #Broadcom #KVM #Virtualization #Linux #CloudRepatriation #Ceph #DevOps #SRE
+#VMware #Cloud #CloudArchitecture #Infrastructure #Architecture #Linux #DevOps #SRE
