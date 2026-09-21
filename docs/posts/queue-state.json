@@ -6,6 +6,13 @@
       "slug": "RM0FhBIG",
       "url": "https://contra.com/community/RM0FhBIG",
       "published_at": "2026-09-21T11:44:01.713680"
+    },
+    "post-02-database-load-average-indexing.rst": {
+      "title": "Why Your Multi-Tenant MariaDB Has a Load Average of 100: The Missing Tenant Index Disaster",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc4Mjc5XQ==",
+      "slug": "X1Tvp8EH",
+      "url": "https://contra.com/community/X1Tvp8EH",
+      "published_at": "2026-09-21T12:00:04.093408"
     }
   },
   "queue_order": []
