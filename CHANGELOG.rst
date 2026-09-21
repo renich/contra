@@ -60,6 +60,10 @@ Changed
 * Populated complete public profile bio with 20+ year enterprise track record (ADIP, AdvantageMLS, Modelyo, CloudSigma, Grupo QUID) and 6 verified authority links (LinkedIn, X/Twitter, GitLab, EVALinux, Blog, MxOS).
 * Optimized profile headline to ``Principal Cloud Architect | OpenStack, KVM & SRE | RHCE``, maximizing keyword density while preserving executive seniority and RHCE certification.
 * Populated multi-role taxonomy titles, industry categories, and historical date ranges across all 4 live flagship portfolio projects via automated MCP prepare/confirm pipelines, populating Contra's derived profile skills and SEO discovery tags.
-* Added `scripts/apply-portfolio-metadata.py <scripts/apply-portfolio-metadata.py>`_ for deterministic portfolio project metadata synchronization.
+* Hardened and restructured the 4 flagship Gateway Services (Infrastructure Audit, FinOps Sprint, VMware Virtualization Rescue, Fractional SRE) on Contra:
+   * Replaced charged VMware copy with calm, enterprise-grade opening focusing on pilot validation and rollback checkpoints.
+   * Qualified FinOps savings claims, anchoring directly in the AdvantageMLS $45,000+/year case study while framing future targets as audit milestones.
+   * Populated explicit structured deliverables arrays and rich-text deliverable blocks across all 4 gateway services.
+* Added `scripts/apply-portfolio-metadata.py <scripts/apply-portfolio-metadata.py>`_ and `scripts/update-gateway-services.py <scripts/update-gateway-services.py>`_ for deterministic MCP catalog synchronization.
 * Hardened repository documentation formatting standards across all `.rst` files, eliminating spaces around forward slashes (``word/word``) and validating clean compilation via ``rstcheck``.
 

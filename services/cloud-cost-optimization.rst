@@ -11,14 +11,14 @@ Cloud FinOps & Infrastructure Cost Optimization Sprint
 Executive Overview
 ==================
 
-Slash escalating monthly cloud expenditures by 25% to 40%, eliminate waste, and establish reproducible cost governance without compromising system performance or reliability.
+Eliminate cloud infrastructure waste, rightsize overprovisioned workloads, and establish reproducible cost governance without compromising system performance or reliability.
 
-Backed by verified real-world outcomes (including slashing AdvantageMLS's annual Google Cloud Platform spend by **$45,000+**), we execute a targeted, 2-week engineering sprint analyzing p99 utilization metrics, eliminating idle and orphaned cloud resources, re-architecting expensive network data egress, and converting legacy infrastructure into modular, drift-controlled **OpenTofu** code.
+Backed by verified real-world outcomes (including cutting AdvantageMLS's annual Google Cloud Platform spend by **$45,000+** as documented in our case study), we execute a targeted, 2-week engineering sprint analyzing p99 utilization metrics, eliminating idle and orphaned cloud resources, re-architecting expensive network data egress, and converting legacy infrastructure into modular, drift-controlled **OpenTofu** code.
 
 Why Cloud Cost Optimization?
 ============================
 
-* **Immediate Positive ROI**: Typical cloud optimizations generate $20,000 to $100,000+ in annualized savings, meaning this sprint frequently pays for itself within the first 60 to 90 days.
+* **Targeted Savings Goals**: We establish concrete, data-backed savings targets during the initial audit phase based on actual historical utilization, rather than generic projections.
 * **Architectural Rightsizing**: We do not merely cut instance sizes blindly; we analyze real-world p99 CPU, memory, and disk IOPS utilization to rightsize machine families safely.
 * **Network Egress Optimization**: Network data transfer between cloud zones, regions, and to the public internet is often an invisible financial drain. We redesign CDN edge rules and internal routing to slash egress fees.
 * **Infrastructure as Code Baseline**: Ensure cost savings remain permanent by codifying the optimized infrastructure in clean, modular OpenTofu/Terraform modules with automated drift detection.

@@ -110,18 +110,39 @@ Featured Portfolio Projects
 Packaged Services
 =================
 
+Primary Gateway Services (Entry Offers)
+---------------------------------------
+
 #. `Infrastructure & Cloud Architecture Audit <services/infrastructure-architecture-audit.rst>`_
    
-   * *Format*: Fixed Price ($2,500 – $5,000)
+   * *Format*: Fixed Price ($3,500)
    * *Timeline*: 5–7 business days
-   * *Deliverable*: Technical findings brief, D2/Mermaid architecture diagrams, prioritized remediation roadmap.
+   * *Deliverables*: Executive Architecture Assessment, Prioritized Remediation Roadmap, Target Systems Architecture Diagrams, 45-Minute Leadership Walkthrough.
    * *Contra Service Link*: https://contra.com/s/62m2YcOk-infrastructure-and-cloud-architecture-audit
+
+#. `Cloud FinOps & Infrastructure Cost Optimization Sprint <services/cloud-cost-optimization.rst>`_
+   
+   * *Format*: Fixed Scope ($4,500)
+   * *Timeline*: 2 weeks
+   * *Deliverables*: Cloud spend & resource audit, savings opportunity matrix, CDN edge & storage optimization, modular OpenTofu IaC repository, financial handover report.
+   * *Contra Service Link*: https://contra.com/s/rLYsZ2vY-cloud-fin-ops-and-infrastructure-cost-optimization-sprint
+
+#. `VMware Virtualization Rescue: Sovereign Migration to KVM & Ceph <services/vmware-to-kvm-virtualization-rescue.rst>`_
+   
+   * *Format*: Fixed Scope ($6,500)
+   * *Timeline*: 2–3 weeks
+   * *Deliverables*: Pre-migration workload audit, hardened CentOS Stream 10 KVM cluster, pilot validation & phased wave migration, systems operations runbook, backup integration & admin workshop.
+   * *Contra Service Link*: https://contra.com/s/FocA2qgU-v-mware-virtualization-rescue-sovereign-kvm-and-ceph-migration
 
 #. `Fractional Principal SRE/Platform Architect <services/fractional-principal-sre.rst>`_
    
    * *Format*: Retainer ($2,000/week or $7,500/month)
    * *Commitment*: 10–15 hrs/week high-leverage architecture review, PR vetting, and incident prevention.
+   * *Deliverables*: Weekly strategic engineering sync, async architecture & RFC reviews, SLI/SLO telemetry oversight, tier-3 escalation advisory, monthly cost & capacity governance.
    * *Contra Service Link*: https://contra.com/s/BcYboLNL-fractional-principal-sre-and-platform-architect
+
+Specialized Infrastructure & Platform Deployments (Proof of Depth)
+------------------------------------------------------------------
 
 #. `Hardened Linux & Container Infrastructure <services/hardened-linux-systems.rst>`_
    
@@ -143,20 +164,6 @@ Packaged Services
    * *Timeline*: 1–2 weeks
    * *Deliverable*: Production Forgejo on CentOS Stream 10, containerized Act Runner fleet on Podman Quadlets, SELinux Enforcing posture, automated backups.
    * *Contra Service Link*: https://contra.com/s/7vW66W2v-sovereign-git-forge-and-cicd-runner-platform-deployment
-
-#. `VMware Virtualization Rescue: Sovereign Migration to KVM & Ceph <services/vmware-to-kvm-virtualization-rescue.rst>`_
-   
-   * *Format*: Fixed Scope ($6,500 – $12,000)
-   * *Timeline*: 2–3 weeks
-   * *Deliverable*: 100% non-destructive migration with sub-60-second fallback, CentOS Stream 10 KVM/libvirt hypervisors, 35%+ net TCO savings, $0 license fees forever.
-   * *Contra Service Link*: https://contra.com/s/FocA2qgU-v-mware-virtualization-rescue-sovereign-kvm-and-ceph-migration
-
-#. `Cloud FinOps & Infrastructure Cost Optimization Sprint <services/cloud-cost-optimization.rst>`_
-   
-   * *Format*: Fixed Scope ($4,500)
-   * *Timeline*: 2 weeks
-   * *Deliverable*: p99 utilization rightsizing, CDN edge caching re-architecture, OpenTofu IaC modularization, 25%–40% monthly cloud bill reduction.
-   * *Contra Service Link*: https://contra.com/s/rLYsZ2vY-cloud-fin-ops-and-infrastructure-cost-optimization-sprint
 
 #. `High-Availability Database Cluster Deployment & Hardening <services/ha-database-clustering.rst>`_
    

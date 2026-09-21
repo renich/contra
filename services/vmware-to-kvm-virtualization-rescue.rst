@@ -11,11 +11,11 @@ VMware Virtualization Rescue: Sovereign Migration to KVM & Ceph
 Executive Overview
 ==================
 
-Escape Broadcom's predatory 200% to 1,500% license renewal price hikes, punitive per-core licensing floors, and vSAN raw capacity billing.
+Plan and execute a phased migration from VMware to a sovereign KVM-based platform, with pilot validation and documented rollback checkpoints.
 
-We deliver a battle-tested, 100% non-destructive migration pathway from VMware vSphere/ESXi to a sovereign virtualization foundation powered by **Enterprise Linux (CentOS Stream 10), KVM/QEMU, and libvirt** (backed by **Ceph** distributed storage for multi-node clusters or **Software RAID** for lean 1–3 node environments).
+We deliver a battle-tested, non-destructive migration pathway from VMware vSphere/ESXi to a sovereign virtualization foundation powered by **Enterprise Linux (CentOS Stream 10), KVM/QEMU, and libvirt** (backed by **Ceph** distributed storage for multi-node clusters or **Software RAID** for lean 1–3 host environments).
 
-Our engineering guarantees: **sub-60-second fallback safety net**, **zero modification of source virtual machines during migration**, **guaranteed 35%+ 3-year net TCO savings**, and **$0 perpetual software licensing costs forever**.
+Our engineering invariants: **sub-60-second fallback safety net**, **zero modification of source virtual machines during migration**, **substantial long-term net TCO reduction**, and **$0 perpetual software licensing costs forever**.
 
 Why Migrate to KVM/libvirt?
 ===========================
