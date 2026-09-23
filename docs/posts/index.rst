@@ -108,3 +108,52 @@ Forensic Post Catalog
    * *Target Service*: Autonomous AI & Agent Workflow Integration
    * *Problem Domain*: Fragile LLM wrappers, hallucinated tool calls, Model Context Protocol (MCP) schemas, role-separated multi-agent pipelines.
    * *Attached Banner*: ``assets/banners/service-ai-agent.jpg``
+
+#. `Post 17: The Ceph Rebalance Death Spiral: Why Unsegregated Networks Freeze Production Cloud Hypervisors <post-17-ceph-storage-rebalance-death-spiral.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Shared storage network congestion, OSD heartbeat timeout cascading failures, Jumbo Frames MTU 9000, recovery QoS limits.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 18: The Docker Firewall Trap: Why Your Container Ports Are Silently Exposed to the World <post-18-docker-firewall-bypass-iptables.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Kernel iptables PREROUTING NAT bypass, unintended 0.0.0.0/0 exposure, loopback bindings, rootless Podman Quadlets.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+#. `Post 19: PostgreSQL Autovacuum Starvation: The Countdown to Emergency Transaction Wraparound <post-19-postgresql-autovacuum-wraparound-crisis.rst>`_
+   
+   * *Target Service*: High-Availability Database Cluster Deployment & Hardening
+   * *Problem Domain*: MVCC dead tuple bloat, vacuum cost limit throttling, 32-bit TXID wraparound threshold, emergency read-only lockout.
+   * *Attached Banner*: ``assets/banners/service-ha-db.jpg``
+
+#. `Post 20: Why Your KVM Database VM Stutters: The Hidden Cost of Cross-NUMA Memory Access <post-20-libvirt-kvm-numa-node-latency.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Multi-socket interconnect bus latency, unaligned vCPU scheduler migrations, Libvirt NUMA cell definitions, static hugepages.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 21: Why Legacy ISC DHCP Breaks in Modern Bare-Metal: Migrating to Kea with PostgreSQL HA <post-21-kea-dhcp-high-availability-failover.rst>`_
+   
+   * *Target Service*: Core Sovereign Network Services: BIND9 DNSSEC, Kea DHCP & Chrony NTP
+   * *Problem Domain*: End-of-life isc-dhcpd, flat file lease locking during boot storms, OMAPI split-brain partitions, Kea PostgreSQL storage.
+   * *Attached Banner*: ``assets/banners/service-core-network.jpg``
+
+#. `Post 22: The 1450 MTU Black Hole: Why Cloud Overlay Networks Silently Drop Encrypted Packets <post-22-openstack-neutron-vxlan-mtu-clamping.rst>`_
+   
+   * *Target Service*: Infrastructure & Cloud Architecture Audit
+   * *Problem Domain*: VXLAN/Geneve tunnel encapsulation overhead, DF bit drop, Path MTU Discovery ICMP filtering, TCP MSS clamping.
+   * *Attached Banner*: ``assets/banners/service-core-network.jpg``
+
+#. `Post 23: The Danger of SaaS Git Dependency: Building an Air-Gapped Sovereign Developer Forge <post-23-sovereign-git-forge-developer-resilience.rst>`_
+   
+   * *Target Service*: Sovereign Git Forge & CI/CD Runner Platform Deployment
+   * *Problem Domain*: SaaS outage blast radius, supply chain lock-in, proprietary IP compliance, lightweight Forgejo/Gitea air-gapped runners.
+   * *Attached Banner*: ``assets/banners/service-git-forge.jpg``
+
+#. `Post 24: Disabling SELinux for Containers is an Engineering Failure: How to Do It Right <post-24-selinux-type-enforcement-rootless-containers.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Container breakout to host root, Multi-Category Security (MCS) labels, volume bind mount :z/:Z flags, rootless Podman.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
