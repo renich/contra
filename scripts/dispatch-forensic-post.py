@@ -119,7 +119,7 @@ def publish_file(file_path: str) -> dict:
         image_path=post_data["banner"],
         tags=post_data["tags"],
         share_to_feed=True,
-        add_to_profile=True
+        add_to_profile=False
     )
 
     post_id = res.get("id")

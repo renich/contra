@@ -13,6 +13,90 @@
       "slug": "X1Tvp8EH",
       "url": "https://contra.com/community/X1Tvp8EH",
       "published_at": "2026-09-21T12:00:04.093408"
+    },
+    "post-03-zombie-cloud-storage-finops.rst": {
+      "title": "The $3,000/Month Zombie Cloud Storage Drain You Don't Know You're Paying For",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc4NTAwXQ==",
+      "slug": "8UjUmOgb",
+      "url": "https://contra.com/community/8UjUmOgb",
+      "published_at": "2026-09-21T13:00:03.711031"
+    },
+    "post-04-private-root-ca-sub-ca-pki.rst": {
+      "title": "Why Public CAs Fail in Private Infrastructure: Building Your Own Enterprise Root & Sub-CA",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc4NzI1XQ==",
+      "slug": "OmdGQ4MF",
+      "url": "https://contra.com/community/OmdGQ4MF",
+      "published_at": "2026-09-21T14:00:03.888604"
+    },
+    "post-05-custom-linux-distros-mkosi-uki.rst": {
+      "title": "Why Mutable Linux is an Operational Liability: Building Custom Immutable OS Images with mkosi & UKI",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc4ODk0XQ==",
+      "slug": "Q4coVI7Q",
+      "url": "https://contra.com/community/Q4coVI7Q",
+      "published_at": "2026-09-21T15:00:03.615436"
+    },
+    "post-06-ssh-sprawl-freeipa-identity.rst": {
+      "title": "Who Has SSH Access to Your Production Fleet Right Now? The Danger of Scattered Keys",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc5MDg1XQ==",
+      "slug": "In0xlhtp",
+      "url": "https://contra.com/community/In0xlhtp",
+      "published_at": "2026-09-21T16:00:03.593797"
+    },
+    "post-07-kubernetes-overkill-podman-quadlets.rst": {
+      "title": "Why You Probably Don't Need Kubernetes: The Power of Rootless Podman & Systemd Quadlets",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzgzMDY2XQ==",
+      "slug": "I058skSw",
+      "url": "https://contra.com/community/I058skSw",
+      "published_at": "2026-09-22T09:00:04.132722"
+    },
+    "post-08-perimeter-vpn-ransomware-zero-trust.rst": {
+      "title": "Your Corporate VPN is an Open Invitation for Ransomware Lateral Movement",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzgzMzY4XQ==",
+      "slug": "2FfrXolr",
+      "url": "https://contra.com/community/2FfrXolr",
+      "published_at": "2026-09-22T10:00:03.900957"
+    },
+    "post-09-vmware-broadcom-kvm-rescue.rst": {
+      "title": "Broadcom License Shock: Why VMware Migrations Don't Have to Be High-Risk",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzgzNjQ4XQ==",
+      "slug": "5VkH1QbJ",
+      "url": "https://contra.com/community/5VkH1QbJ",
+      "published_at": "2026-09-22T11:00:04.459699"
+    },
+    "post-10-alert-fatigue-golden-signals.rst": {
+      "title": "Alert Fatigue Kills SREs: The 4 Golden Signals vs 300 Noisy Slack Pings",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzgzOTIxXQ==",
+      "slug": "rglhPrB6",
+      "url": "https://contra.com/community/rglhPrB6",
+      "published_at": "2026-09-22T12:00:04.065195"
+    },
+    "post-11-clock-drift-distributed-databases.rst": {
+      "title": "Why Clocks Drift and Break Your Distributed Database: The Chrony Stratum-1 Fix",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg0MTY0XQ==",
+      "slug": "b3FSQLdN",
+      "url": "https://contra.com/community/b3FSQLdN",
+      "published_at": "2026-09-22T13:00:04.088557"
+    },
+    "post-12-dns-spoofing-bind9-dnssec.rst": {
+      "title": "The Hidden Vulnerability in Your DNS: Why Split-Horizon BIND9 & DNSSEC Are Mandatory",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg0Mzc2XQ==",
+      "slug": "P7wOSw1s",
+      "url": "https://contra.com/community/P7wOSw1s",
+      "published_at": "2026-09-22T14:00:03.752673"
+    },
+    "post-13-email-deliverability-exu-suite.rst": {
+      "title": "Email Deliverability Hell: How to Achieve a 10/10 Score Without SaaS Extortion",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg0NTg0XQ==",
+      "slug": "rPgWQYPF",
+      "url": "https://contra.com/community/rPgWQYPF",
+      "published_at": "2026-09-22T15:00:04.153147"
+    },
+    "post-14-docker-root-daemon-vulnerability.rst": {
+      "title": "The Danger of Running Docker as Root on Production Bare Metal",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg0NzI1XQ==",
+      "slug": "GiYu8hzu",
+      "url": "https://contra.com/community/GiYu8hzu",
+      "published_at": "2026-09-22T16:00:04.461817"
     }
   },
   "queue_order": []

@@ -215,7 +215,7 @@ def publish_post(
     image_path: Optional[str] = None,
     tags: Optional[List[str]] = None,
     share_to_feed: bool = True,
-    add_to_profile: bool = True
+    add_to_profile: bool = False
 ) -> Dict:
     cookie_header = borrow_firefox_session()
     headers = get_headers(cookie_header, "useCreateSocialPostMutationMutation")
