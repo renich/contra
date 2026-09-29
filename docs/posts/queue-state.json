@@ -97,6 +97,76 @@
       "slug": "GiYu8hzu",
       "url": "https://contra.com/community/GiYu8hzu",
       "published_at": "2026-09-22T16:00:04.461817"
+    },
+    "post-15-manual-installs-rpm-dnf-repos.rst": {
+      "title": "The Chaos of Manual Software Installs: Enterprise RPM Packaging & GPG Signing",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg4NTY3XQ==",
+      "slug": "fRAozEA5",
+      "url": "https://contra.com/community/fRAozEA5",
+      "published_at": "2026-09-23T09:00:04.335856"
+    },
+    "post-16-ai-agents-deterministic-mcp-harness.rst": {
+      "title": "Why Most \"AI Agents\" Fail in Production: Probabilistic Scripts vs Deterministic Harnesses",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg4OTIyXQ==",
+      "slug": "s3cv87dH",
+      "url": "https://contra.com/community/s3cv87dH",
+      "published_at": "2026-09-23T10:00:03.685569"
+    },
+    "post-17-ceph-storage-rebalance-death-spiral.rst": {
+      "title": "The Ceph Rebalance Death Spiral: Why Unsegregated Networks Freeze Production Cloud Hypervisors",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg5MjUwXQ==",
+      "slug": "v1MLRPps",
+      "url": "https://contra.com/community/v1MLRPps",
+      "published_at": "2026-09-23T11:00:03.528465"
+    },
+    "post-18-docker-firewall-bypass-iptables.rst": {
+      "title": "The Docker Firewall Trap: Why Your Container Ports Are Silently Exposed to the World",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg5NjEwXQ==",
+      "slug": "i4ou75MB",
+      "url": "https://contra.com/community/i4ou75MB",
+      "published_at": "2026-09-23T12:00:04.537038"
+    },
+    "post-19-postgresql-autovacuum-wraparound-crisis.rst": {
+      "title": "PostgreSQL Autovacuum Starvation: The Countdown to Emergency Transaction Wraparound",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg5ODg0XQ==",
+      "slug": "7xzWAK6s",
+      "url": "https://contra.com/community/7xzWAK6s",
+      "published_at": "2026-09-23T13:00:03.357504"
+    },
+    "post-20-libvirt-kvm-numa-node-latency.rst": {
+      "title": "Why Your KVM Database VM Stutters: The Hidden Cost of Cross-NUMA Memory Access",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzkwMTQ0XQ==",
+      "slug": "nFBpT2SR",
+      "url": "https://contra.com/community/nFBpT2SR",
+      "published_at": "2026-09-23T14:00:03.342847"
+    },
+    "post-21-kea-dhcp-high-availability-failover.rst": {
+      "title": "Why Legacy ISC DHCP Breaks in Modern Bare-Metal: Migrating to Kea with PostgreSQL HA",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzkwMzQ3XQ==",
+      "slug": "cK4GpZ9m",
+      "url": "https://contra.com/community/cK4GpZ9m",
+      "published_at": "2026-09-23T15:00:03.489817"
+    },
+    "post-22-openstack-neutron-vxlan-mtu-clamping.rst": {
+      "title": "The 1450 MTU Black Hole: Why Cloud Overlay Networks Silently Drop Encrypted Packets",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzkwNTQ5XQ==",
+      "slug": "ZswFO2uS",
+      "url": "https://contra.com/community/ZswFO2uS",
+      "published_at": "2026-09-23T16:00:03.834387"
+    },
+    "post-23-sovereign-git-forge-developer-resilience.rst": {
+      "title": "The Danger of SaaS Git Dependency: Building an Air-Gapped Sovereign Developer Forge",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzkzNjkzXQ==",
+      "slug": "kEGTwbty",
+      "url": "https://contra.com/community/kEGTwbty",
+      "published_at": "2026-09-24T09:00:03.979391"
+    },
+    "post-24-selinux-type-enforcement-rootless-containers.rst": {
+      "title": "Disabling SELinux for Containers is an Engineering Failure: How to Do It Right",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxMzkzOTUwXQ==",
+      "slug": "SemTluKc",
+      "url": "https://contra.com/community/SemTluKc",
+      "published_at": "2026-09-24T10:00:04.242657"
     }
   },
   "queue_order": []
