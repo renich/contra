@@ -158,17 +158,31 @@ def get_all_posts() -> list:
     return sorted(glob.glob(pattern))
 
 
-def cmd_next():
+def cmd_next(cycle: bool = True):
     all_posts = get_all_posts()
     state = load_state()
     published = state.get("published", {})
 
+    # 1. First priority: publish any pending, unshared posts
     for p in all_posts:
         base = os.path.basename(p)
         if base not in published:
             print(f"[*] Found next post in queue: {base}")
             publish_file(p)
             return
+
+    # 2. Cycling mode: re-publish the least recently published post
+    if cycle and all_posts:
+        sorted_by_pub = sorted(
+            all_posts,
+            key=lambda p: published.get(os.path.basename(p), {}).get("published_at", "")
+        )
+        oldest_post = sorted_by_pub[0]
+        oldest_base = os.path.basename(oldest_post)
+        oldest_time = published.get(oldest_base, {}).get("published_at", "")[:16]
+        print(f"[*] All posts published once. Cycling least recent post: {oldest_base} (last published: {oldest_time})")
+        publish_file(oldest_post)
+        return
 
     print("[!] All queued posts have already been published!")
 

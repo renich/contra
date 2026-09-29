@@ -8,6 +8,21 @@ The format is based on `Keep a Changelog <https://keepachangelog.com/en/1.0.0/>`
 
 Formatting Standard: All documentation strictly follows Sphinx reStructuredText conventions with zero spaces around forward slashes (``word/word``).
 
+Version 1.3.0 (2026-09-29)
+==========================
+
+Added (v1.3.0)
+--------------
+
+* **Contra Community Forensic Post Vault Full Expansion (64 Posts Total)**:
+   * Authored and staged 32 new problem-aware architectural teardowns (Posts 33 through 64) in ``docs/posts/``, expanding the total vault to 64 posts.
+   * Full 64-post pipeline provides 8 daily business-hour dispatches across 8 full business days of unique content before cleanly cycling oldest posts.
+   * Batch A (Linux & Systems Hardening): ``/tmp`` mounting without ``noexec/nosuid/nodev``, Linux kernel network sysctls (SYN cookies, ICMP redirects, rp_filter), Systemd service watchdogs & restart rate limiting (``StartLimitBurst``), NVMe multi-queue I/O schedulers (``none`` vs legacy ``bfq``), Auditd kernel syscall auditing with immutable rules (``-e 2``), Compressed RAM swap (``zram-generator``) preventing disk thrashing, PAM stack order privilege escalation vulnerabilities, and Dual-bank A/B immutable OS rollbacks with ``systemd-sysupdate``.
+   * Batch B (Database & Ingress Architecture): PostgreSQL connection starvation and PgBouncer pooling, MySQL/MariaDB ``innodb_buffer_pool_size`` default trap, Read-after-write replication lag mitigation via ProxySQL, Redis single-threaded blocking (``KEYS *`` and large ``FLUSHALL`` freezes), HAProxy stick-tables wire-speed rate-limiting, Caddy automatic ACME 429 lockout traps during staging, BIND9 open recursion 50x UDP amplification DDoS, and TCP Keepalive vs firewall conntrack timeouts.
+   * Batch C (Virtualization, Storage & Cloud FinOps): Dual-stack IPv6 routing black holes & Happy Eyeballs, TLS 1.3 0-RTT replay vulnerabilities on non-idempotent endpoints, Ceph BlueStore RocksDB write amplification and dedicated NVMe WAL/DB partitions, VirtIO memory ballooning latency spikes vs static guest allocations, Live KVM migration network saturation & dedicated 25GbE VLANs, Cloud NAT gateway bill shock and VPC Gateway Endpoints, Unattached Elastic IPs & orphan cloud resource cost leaks, and Multi-cloud network egress penalties on cross-cloud database connectivity.
+   * Batch D (Identity, Security, Observability & AI): FreeIPA Kerberos cross-realm trust and missing DNS SRV records, SSH host key fingerprint pinning vs ``StrictHostKeyChecking=accept-new`` risks, Deprecated 1024-bit DKIM keys and automated 2048-bit rotation, Sovereign email PTR/rDNS mismatch causing spam folder placement, CI/CD runner Docker socket mounting and cloud IAM metadata theft, Air-gapped package caching (PyPI/npm/DNF) preventing upstream build outages, Grafana dashboard query storms causing self-inflicted Prometheus DDoS, and Deterministic AI agent harnesses with Model Context Protocol (MCP) typed schemas vs probabilistic wrappers.
+   * Updated master post index catalog in ``docs/posts/index.rst`` to reflect all 64 posts.
+
 Version 1.2.0 (2026-09-29)
 ==========================
 

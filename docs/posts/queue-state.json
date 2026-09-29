@@ -167,6 +167,13 @@
       "slug": "SemTluKc",
       "url": "https://contra.com/community/SemTluKc",
       "published_at": "2026-09-24T10:00:04.242657"
+    },
+    "post-25-wireguard-site-to-site-kernel-routing.rst": {
+      "title": "Why Site-to-Site IPsec Tunnels Flap: Migrating to Kernel-Native WireGuard Mesh",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDIzNTYxXQ==",
+      "slug": "ymvPvj0g",
+      "url": "https://contra.com/community/ymvPvj0g",
+      "published_at": "2026-09-29T13:00:04.077072"
     }
   },
   "queue_order": []

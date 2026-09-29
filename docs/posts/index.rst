@@ -205,4 +205,197 @@ Forensic Post Catalog
    * *Problem Domain*: Unconfined host service privilege escalation, ProtectSystem=strict, ProtectHome=yes, PrivateTmp, SystemCallFilter sandboxing.
    * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
 
+#. `Post 33: The /tmp Insecurity Trap: Why Mounting Without noexec, nosuid, and nodev Invites Malware Execution <post-33-tmp-noexec-nosuid-filesystem-hardening.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Linux filesystem hardening, world-writable directories, tmpfs mount options, systemd PrivateTmp.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+#. `Post 34: Default Linux Kernel Network Stack Vulnerabilities: Why Out-of-the-Box Sysctls Fail Production <post-34-kernel-network-sysctl-hardening.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Linux kernel network sysctls, TCP SYN cookies, ICMP redirect rejection, reverse path filtering.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+#. `Post 35: Silent Service Hangs: How Systemd Watchdogs and Restart Rate Limiting Prevent Flapping Catastrophes <post-35-systemd-service-watchdog-flapping.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Systemd service supervision, WatchdogSec, sd_notify heartbeats, StartLimitBurst flapping protection.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+#. `Post 36: The NVMe I/O Scheduler Mistake: Why Legacy Disk Algorithms Throttle Modern Solid-State Storage <post-36-nvme-io-schedulers-database-throughput.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: NVMe multi-queue block layer, none elevator scheduler, mq-deadline tuning, persistent udev rules.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+#. `Post 37: The Untracked Root Breach: Implementing Immutable Linux Syscall Auditing with auditd <post-37-auditd-syscall-monitoring-immutable-rules.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Linux audit subsystem, kernel syscall monitoring, privilege escalation tracking, -e 2 immutable rules.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+#. `Post 38: Disk Swap Thrashing vs Compressed RAM: Why Modern Linux Fleets Depend on zram-generator <post-38-zram-compressed-swap-preventing-oom.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Linux memory subsystem, disk swap thrashing, systemd-zram-generator, in-memory ZSTD compression.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+#. `Post 39: The Pluggable Authentication Module (PAM) Trap: How Misordered Directives Bypass Security <post-39-pam-stack-order-privilege-escalation.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Linux PAM stack ordering, authselect profiles, pam_wheel, multi-factor authentication enforcement.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+#. `Post 40: Zero-Downtime OS Upgrades: Implementing Dual-Bank A/B Bootable Partitions with systemd-sysupdate <post-40-dual-bank-ab-immutable-os-rollbacks.rst>`_
+   
+   * *Target Service*: Custom Linux Distribution & Immutable OS Engineering (mkosi & UKI)
+   * *Problem Domain*: In-place update hazards, dual-bank A/B partitioning, UKI image deployment, systemd-sysupdate rollbacks.
+   * *Attached Banner*: ``assets/banners/service-custom-os.jpg``
+
+#. `Post 41: PostgreSQL Connection Starvation: Why Forking 500 Backend Processes Destroys Latency <post-41-postgresql-connection-starvation-pgbouncer.rst>`_
+   
+   * *Target Service*: High-Availability Database Cluster Deployment & Hardening
+   * *Problem Domain*: PostgreSQL process-per-connection architecture, context switching, transaction pooling with PgBouncer.
+   * *Attached Banner*: ``assets/banners/service-ha-db.jpg``
+
+#. `Post 42: The 128MB Default Trap: Why Your 64GB Database Server is Crawling on Disk I/O <post-42-mariadb-innodb-buffer-pool-default-trap.rst>`_
+   
+   * *Target Service*: High-Availability Database Cluster Deployment & Hardening
+   * *Problem Domain*: MariaDB/MySQL InnoDB buffer pool sizing, RAM allocation, read/write amplification mitigation.
+   * *Attached Banner*: ``assets/banners/service-ha-db.jpg``
+
+#. `Post 43: Read-After-Write Consistency Bugs: How Async Database Replication Breaks User Experience <post-43-database-read-after-write-replication-lag.rst>`_
+   
+   * *Target Service*: High-Availability Database Cluster Deployment & Hardening
+   * *Problem Domain*: Asynchronous replication delay, stale reads, Layer-7 query routing with ProxySQL, causal stickiness.
+   * *Attached Banner*: ``assets/banners/service-ha-db.jpg``
+
+#. `Post 44: The Single-Threaded Freeze: Why Running KEYS * on Production Redis Halts Your Entire Platform <post-44-redis-single-threaded-blocking-commands.rst>`_
+   
+   * *Target Service*: High-Availability Database Cluster Deployment & Hardening
+   * *Problem Domain*: Redis single-threaded event loop, blocking O(N) operations, non-blocking SCAN, UNLINK async deletion.
+   * *Attached Banner*: ``assets/banners/service-ha-db.jpg``
+
+#. `Post 45: Stopping Layer-7 Flood Attacks at the Edge: In-Memory Rate Limiting with HAProxy Stick-Tables <post-45-haproxy-stick-tables-ddos-rate-limiting.rst>`_
+   
+   * *Target Service*: High-Availability Ingress & Hardened Reverse Proxies (HAProxy & Caddy)
+   * *Problem Domain*: Layer-7 flood attacks, HAProxy stick-tables, edge rate limiting, multi-node peer synchronization.
+   * *Attached Banner*: ``assets/banners/service-ha-proxy.jpg``
+
+#. `Post 46: The Let's Encrypt 429 Lockout: Why Automatic TLS in Staging Environments Breaks Deployments <post-46-caddy-letsencrypt-rate-limit-lockout.rst>`_
+   
+   * *Target Service*: High-Availability Ingress & Hardened Reverse Proxies (HAProxy & Caddy)
+   * *Problem Domain*: Automated ACME rate limits, staging endpoints, centralized certificate caches, internal private PKI.
+   * *Attached Banner*: ``assets/banners/service-ha-proxy.jpg``
+
+#. `Post 47: The Open Recursion Hazard: Why Unrestricted DNS Servers Become Global DDoS Amplifiers <post-47-bind9-open-recursion-amplification-ddos.rst>`_
+   
+   * *Target Service*: Core Sovereign Network Services: BIND9 DNSSEC, Kea DHCP & Chrony NTP
+   * *Problem Domain*: Open DNS resolver reflection, 50x UDP amplification attacks, BIND9 recursion ACLs, Response Rate Limiting.
+   * *Attached Banner*: ``assets/banners/service-core-network.jpg``
+
+#. `Post 48: The Phantom Connection: Why Stateful Firewalls Silently Sever Idle Database & Worker Sockets <post-48-tcp-keepalive-firewall-conntrack-timeouts.rst>`_
+   
+   * *Target Service*: Core Sovereign Network Services: BIND9 DNSSEC, Kea DHCP & Chrony NTP
+   * *Problem Domain*: Stateful firewall connection tracking timeouts, Linux TCP keepalive tuning, application heartbeat intervals.
+   * *Attached Banner*: ``assets/banners/service-core-network.jpg``
+
+#. `Post 49: Dual-Stack IPv6 Routing Black Holes: Why Incomplete IPv6 Configurations Stall Web Applications <post-49-ipv6-dual-stack-routing-black-holes.rst>`_
+   
+   * *Target Service*: Core Sovereign Network Services: BIND9 DNSSEC, Kea DHCP & Chrony NTP
+   * *Problem Domain*: Happy Eyeballs fallback delay, ICMPv6 filtering hazards, Path MTU discovery, TCP MSS clamping.
+   * *Attached Banner*: ``assets/banners/service-core-network.jpg``
+
+#. `Post 50: The TLS 1.3 0-RTT Vulnerability: How Early Data Replays Compromise Non-Idempotent APIs <post-50-tls-13-zero-rtt-replay-attacks.rst>`_
+   
+   * *Target Service*: High-Availability Ingress & Hardened Reverse Proxies (HAProxy & Caddy)
+   * *Problem Domain*: TLS 1.3 0-RTT early data replay attacks, non-idempotent HTTP POST mutations, edge anti-replay filtering.
+   * *Attached Banner*: ``assets/banners/service-ha-proxy.jpg``
+
+#. `Post 51: Ceph BlueStore RocksDB Bottlenecks: Why Dedicated NVMe WAL/DB Partitions Are Essential <post-51-ceph-bluestore-rocksdb-write-amplification.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Ceph BlueStore write amplification, RocksDB LSM-tree metadata compaction, dedicated NVMe DB/WAL partitions.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 52: VirtIO Memory Ballooning: Why Dynamic RAM Stealing Causes Unpredictable VM Latency Spikes <post-52-virtio-memory-ballooning-latency-spikes.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Hypervisor memory overcommit, VirtIO balloon inflation stalls, guest kernel page fault storms, static HugePages.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 53: Live VM Migration Bandwidth Choke: Preventing Hypervisor Network Saturation During Evacuations <post-53-kvm-live-migration-network-saturation.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: QEMU live migration uplink saturation, tenant packet loss, dedicated migration VLANs, bandwidth throttling.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 54: The Cloud NAT Gateway Bill Shock: Why Missing VPC Endpoints Drain $1,000s in S3 & GCS Traffic <post-54-cloud-nat-gateway-vpc-endpoint-finops.rst>`_
+   
+   * *Target Service*: Cloud FinOps & Infrastructure Cost Optimization Sprint
+   * *Problem Domain*: Managed NAT Gateway data processing fees, internal object storage traffic, AWS Gateway Endpoints, Private Google Access.
+   * *Attached Banner*: ``assets/banners/service-cloud-finops.jpg``
+
+#. `Post 55: Orphan Cloud Infrastructure: The Silent Cost Leak of Unattached IPs, Disks, and Old Load Balancers <post-55-unattached-elastic-ips-orphan-resources.rst>`_
+   
+   * *Target Service*: Cloud FinOps & Infrastructure Cost Optimization Sprint
+   * *Problem Domain*: Zombie cloud resources, unattached persistent SSDs, idle IPv4 hourly surcharges, automated OpenTofu hygiene.
+   * *Attached Banner*: ``assets/banners/service-cloud-finops.jpg``
+
+#. `Post 56: The Multi-Cloud Egress Penalty: Why Splitting Database and App Across Clouds Destroys Budgets <post-56-multi-cloud-egress-penalties-architecture.rst>`_
+   
+   * *Target Service*: Cloud FinOps & Infrastructure Cost Optimization Sprint
+   * *Problem Domain*: Multi-cloud public internet egress costs, cross-cloud latency inflation, data gravity, private interconnect peering.
+   * *Attached Banner*: ``assets/banners/service-cloud-finops.jpg``
+
+#. `Post 57: Kerberos Ticket Failures: Why Missing DNS SRV Records Break FreeIPA Cross-Realm Trust <post-57-freeipa-kerberos-cross-realm-srv-records.rst>`_
+   
+   * *Target Service*: Enterprise FreeIPA HA & Centralized PKI/CA Infrastructure
+   * *Problem Domain*: Active Directory cross-realm trust, Kerberos KDC dynamic discovery, DNS SRV records, SSSD cross-forest validation.
+   * *Attached Banner*: ``assets/banners/service-freeipa-pki.jpg``
+
+#. `Post 58: The StrictHostKeyChecking Blindspot: Hardening Enterprise SSH with DNS SSHFP & Signed CA Keys <post-58-ssh-host-key-fingerprint-pinning-security.rst>`_
+   
+   * *Target Service*: Enterprise FreeIPA HA & Centralized PKI/CA Infrastructure
+   * *Problem Domain*: SSH host key verification bypass, man-in-the-middle risks, DNSSEC SSHFP fingerprints, OpenSSH Certificate Authorities.
+   * *Attached Banner*: ``assets/banners/service-freeipa-pki.jpg``
+
+#. `Post 59: Obsolete 1024-Bit DKIM Keys: Automated 2048-Bit Cryptographic Rotation for Enterprise Mail <post-59-dkim-key-rotation-cryptographic-hygiene.rst>`_
+   
+   * *Target Service*: Sovereign Enterprise Mail Server & exu Suite Deployment
+   * *Problem Domain*: Deprecated 1024-bit RSA DKIM keys, mail receiver spam penalties, dual-selector zero-downtime rotation, TSIG DDNS updates.
+   * *Attached Banner*: ``assets/banners/service-exu-mail.jpg``
+
+#. `Post 60: The PTR Record Trap: Why Missing Reverse DNS Lands Sovereign Mail Straight in Spam Folders <post-60-sovereign-mail-reverse-dns-ptr-mismatch.rst>`_
+   
+   * *Target Service*: Sovereign Enterprise Mail Server & exu Suite Deployment
+   * *Problem Domain*: Missing reverse DNS (PTR) records, HELO/EHLO identity mismatch, Forward-Confirmed Reverse DNS (FCrDNS), MTA-STS.
+   * *Attached Banner*: ``assets/banners/service-exu-mail.jpg``
+
+#. `Post 61: Mounting /var/run/docker.sock in CI/CD: The Direct Path to Host Root & Cloud IAM Theft <post-61-ci-cd-docker-socket-cloud-iam-theft.rst>`_
+   
+   * *Target Service*: Sovereign Git Forge & CI/CD Runner Platform Deployment
+   * *Problem Domain*: Docker socket container breakout, host root escalation, cloud instance metadata IAM theft, rootless Podman runners.
+   * *Attached Banner*: ``assets/banners/service-git-forge.jpg``
+
+#. `Post 62: Upstream Dependency Outages: Why Production CI/CD Pipelines Require Local DNF & Artifact Mirrors <post-62-air-gapped-package-caching-build-resilience.rst>`_
+   
+   * *Target Service*: Sovereign Git Forge & CI/CD Runner Platform Deployment
+   * *Problem Domain*: Upstream registry outages, single points of failure, local caching proxies, air-gapped CI/CD runners, GPG-signed DNF mirrors.
+   * *Attached Banner*: ``assets/banners/service-git-forge.jpg``
+
+#. `Post 63: Self-Inflicted Monitoring Outages: How 50 Uncached Grafana Dashboards Crash Prometheus <post-63-grafana-query-storms-prometheus-ddos.rst>`_
+   
+   * *Target Service*: Production Observability & SRE Telemetry Platform
+   * *Problem Domain*: PromQL query storms, subquery memory exhaustion, TSDB OOM crashes, Prometheus Recording Rules, Thanos Query Frontend.
+   * *Attached Banner*: ``assets/banners/service-observability.jpg``
+
+#. `Post 64: Beyond Prompt Engineering: Why Enterprise AI Agents Require Typed Tool Contracts and Sandboxed Runtimes <post-64-deterministic-ai-agent-harness-mcp.rst>`_
+   
+   * *Target Service*: Autonomous AI & Agent Workflow Integration
+   * *Problem Domain*: Probabilistic LLM wrapper failures, hallucinated tool calls, Model Context Protocol (MCP) schemas, isolated sandbox runtimes.
+   * *Attached Banner*: ``assets/banners/service-ai-agent.jpg``
+
+
 
