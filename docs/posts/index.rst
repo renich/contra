@@ -157,3 +157,52 @@ Forensic Post Catalog
    * *Problem Domain*: Container breakout to host root, Multi-Category Security (MCS) labels, volume bind mount :z/:Z flags, rootless Podman.
    * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
 
+#. `Post 25: Why Site-to-Site IPsec Tunnels Flap: Migrating to Kernel-Native WireGuard Mesh <post-25-wireguard-site-to-site-kernel-routing.rst>`_
+   
+   * *Target Service*: Zero-Trust Remote Access & Identity-Aware Architecture
+   * *Problem Domain*: IKE phase 1/2 negotiation renegotiation timeouts, stateful firewall tracking drops, in-kernel stateless WireGuard.
+   * *Attached Banner*: ``assets/banners/service-zero-trust.jpg``
+
+#. `Post 26: Why the Linux OOM Killer Nukes Your Database First: cgroups v2 & Memory Protection <post-26-systemd-cgroupsv2-oom-killer-memory-leaks.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Kernel oom_score heuristics targeting high-RSS databases, systemd cgroups v2 MemoryMin/MemoryLow protection, oom_score_adj.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+#. `Post 27: The Dynamic Routing Trap: Why Static Default Gateways Fail in Multi-Rack Datacenters <post-27-bgp-evpn-bare-metal-sdn-bird.rst>`_
+   
+   * *Target Service*: Core Sovereign Network Services: BIND9 DNSSEC, Kea DHCP & Chrony NTP
+   * *Problem Domain*: Static gateway black holes, multi-rack Layer-2 Spanning Tree loops, BIRD BGP routing to the host, sub-second BFD failover.
+   * *Attached Banner*: ``assets/banners/service-core-network.jpg``
+
+#. `Post 28: Prometheus High-Cardinality Explosion: When Metrics Scrapes Crash Your Monitoring Node <post-28-prometheus-cardinality-explosion-thanos.rst>`_
+   
+   * *Target Service*: Production Observability & SRE Telemetry Platform
+   * *Problem Domain*: Dynamic label values (UUIDs/IDs) blowing out TSDB in-memory index, OOM crashes, metric relabeling, Thanos object storage.
+   * *Attached Banner*: ``assets/banners/service-observability.jpg``
+
+#. `Post 29: The MariaDB Galera Split-Brain Trap: Why 2-Node Synchronous Clusters Are an Illusion <post-29-mariadb-galera-split-brain-arbitrator.rst>`_
+   
+   * *Target Service*: High-Availability Database Cluster Deployment & Hardening
+   * *Problem Domain*: 2-node Galera quorum breakdown during network hiccups, non-primary lockout, garbd lightweight tie-breaker, mariabackup SST.
+   * *Attached Banner*: ``assets/banners/service-ha-db.jpg``
+
+#. `Post 30: Ansible Playbook Drift: Why 500-Line Automation Scripts Still Leave Snowflake Servers <post-30-ansible-immutable-configuration-drift.rst>`_
+   
+   * *Target Service*: Enterprise RPM Packaging, GPG Signing & Automated DNF Repositories
+   * *Problem Domain*: Upstream dependency version drift, incomplete absent teardowns, immutable clean-room RPM packaging, atomic dnf rollbacks.
+   * *Attached Banner*: ``assets/banners/service-rpm-dnf.jpg``
+
+#. `Post 31: The Cloud Repatriation Math: Slashing $15,000/Month AWS Bills with Sovereign Bare-Metal <post-31-cloud-repatriation-bare-metal-economics.rst>`_
+   
+   * *Target Service*: Cloud FinOps & Infrastructure Cost Optimization Sprint
+   * *Problem Domain*: Hyperscale 5x compute markups and egress penalties, steady-state workload repatriation, private KVM/QEMU elasticity.
+   * *Attached Banner*: ``assets/banners/service-cloud-finops.jpg``
+
+#. `Post 32: Systemd Service Sandboxing: Why Running Daemons Without Linux Namespaces is Reckless <post-32-systemd-service-sandboxing-security.rst>`_
+   
+   * *Target Service*: Hardened Linux & Container Infrastructure
+   * *Problem Domain*: Unconfined host service privilege escalation, ProtectSystem=strict, ProtectHome=yes, PrivateTmp, SystemCallFilter sandboxing.
+   * *Attached Banner*: ``assets/banners/service-hardened-linux.jpg``
+
+
