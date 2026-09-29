@@ -8,6 +8,23 @@ The format is based on `Keep a Changelog <https://keepachangelog.com/en/1.0.0/>`
 
 Formatting Standard: All documentation strictly follows Sphinx reStructuredText conventions with zero spaces around forward slashes (``word/word``).
 
+Version 1.2.0 (2026-09-29)
+==========================
+
+Added (v1.2.0)
+--------------
+
+* **Contra Community Forensic Post Vault Expansion (Batch 2: Posts 25–32)**:
+   * Authored and staged Posts 25 through 32 in ``docs/posts/`` expanding the vault to 32 problem-aware forensic teardowns.
+   * Topics include: WireGuard mesh vs fragile IPsec tunnels, Linux OOM killer heuristics and cgroups v2 memory protection, Dynamic BGP routing to host with BIRD on bare-metal, Prometheus TSDB cardinality explosion and Thanos scaling, MariaDB Galera 2-node split-brain trap and garbd quorum, Ansible configuration drift and immutable RPM packaging, Cloud repatriation economics and bare-metal math, and Systemd namespace process sandboxing.
+   * Total organic reach across first 24 posts reached 1,912 impressions on Contra Community.
+
+Changed (v1.2.0)
+----------------
+
+* **Profile Positioning & Headline Correction**:
+   * Resolved typographical error in live profile headline via Contra MCP, setting official headline to ``Principal Cloud Architect | OpenStack, KVM & SRE | RHCE``.
+
 Version 1.1.0 (2026-09-21)
 ==========================
 
