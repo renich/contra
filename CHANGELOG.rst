@@ -8,6 +8,32 @@ The format is based on `Keep a Changelog <https://keepachangelog.com/en/1.0.0/>`
 
 Formatting Standard: All documentation strictly follows Sphinx reStructuredText conventions with zero spaces around forward slashes (``word/word``).
 
+Version 1.4.0 (2026-10-08)
+==========================
+
+Added (v1.4.0)
+--------------
+
+* **Contra Community Forensic Post Vault Expansion: VMware-to-KVM Series (72 Posts Total)**:
+   * Authored and staged 8 specialized forensic teardowns (Posts 65 through 72) in ``docs/posts/`` focusing on the technical mechanics of migrating VMware workloads to enterprise KVM/QEMU, Libvirt, and Ceph:
+     * Post 65: Windows storage controller driver missing VirtIO, ``0x0000007B`` BSOD boot loops, and offline registry injection via ``virt-v2v``.
+     * Post 66: VMDK thin-to-thick conversion blowup, unmapped zero blocks, ``-S 4k`` sparse hole-punching, and direct Ceph RBD network streaming.
+     * Post 67: Replacing vSphere Distributed Switches (DVS) with wire-speed native Linux Bridge VLAN filtering (``vlan_filtering 1``) and LACP bonding without Open vSwitch daemon complexity.
+     * Post 68: Open-source Storage vMotion parity using QEMU drive-mirror and dirty bitmap block tracking over NBD with zero guest downtime.
+     * Post 69: Architectural critique of Proxmox cluster state engines (``pmxcfs`` quorum freezes) versus hardened Enterprise Linux KVM with declarative Libvirt XML and GitOps automation.
+     * Post 70: Replacing Veeam and proprietary CBT locking with native QEMU dirty bitmap incremental backups and non-blocking external snapshots.
+     * Post 71: Resolving KVM database p99 query latency degradation via declarative vNUMA mirroring, strict ``numatune`` memory node binding, and 1:1 vCPU core pinning.
+     * Post 72: vSphere HA failover parity using Corosync and Pacemaker with mandatory IPMI/iLO/Redfish hardware fencing (STONITH) to eliminate split-brain data corruption.
+   * All posts link directly to the productized sprint `VMware Virtualization Rescue: Sovereign KVM & Ceph Migration <services/vmware-to-kvm-virtualization-rescue.rst>`_ on Contra with banner ``assets/banners/service-vmware-rescue.jpg``.
+   * Updated master post index catalog in ``docs/posts/index.rst`` to reflect all 72 posts.
+
+Changed (v1.4.0)
+----------------
+
+* **Live Contra Profile Alignment**:
+   * Applied live profile draft update via Contra MCP, refreshing public bio copy to highlight enterprise Linux virtualization, Ceph distributed storage, and sovereign infrastructure architecture.
+   * Confirmed ``availableForWork`` status actively broadcasted on Contra.
+
 Version 1.3.0 (2026-09-29)
 ==========================
 

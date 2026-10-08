@@ -2,136 +2,136 @@
   "published": {
     "post-01-haproxy-single-point-of-failure.rst": {
       "title": "The Single HAProxy Illusion: Why Your Load Balancer Isn't Actually High Availability",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc4MTkzXQ==",
-      "slug": "RM0FhBIG",
-      "url": "https://contra.com/community/RM0FhBIG",
-      "published_at": "2026-09-21T11:44:01.713680"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDU4ODI3XQ==",
+      "slug": "bTceMXfG",
+      "url": "https://contra.com/community/bTceMXfG",
+      "published_at": "2026-10-05T11:00:03.846038"
     },
     "post-02-database-load-average-indexing.rst": {
       "title": "Why Your Multi-Tenant MariaDB Has a Load Average of 100: The Missing Tenant Index Disaster",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc4Mjc5XQ==",
-      "slug": "X1Tvp8EH",
-      "url": "https://contra.com/community/X1Tvp8EH",
-      "published_at": "2026-09-21T12:00:04.093408"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDU5MjA5XQ==",
+      "slug": "sNgTchlM",
+      "url": "https://contra.com/community/sNgTchlM",
+      "published_at": "2026-10-05T12:00:04.082054"
     },
     "post-03-zombie-cloud-storage-finops.rst": {
       "title": "The $3,000/Month Zombie Cloud Storage Drain You Don't Know You're Paying For",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc4NTAwXQ==",
-      "slug": "8UjUmOgb",
-      "url": "https://contra.com/community/8UjUmOgb",
-      "published_at": "2026-09-21T13:00:03.711031"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDU5NTExXQ==",
+      "slug": "0OZPuHO7",
+      "url": "https://contra.com/community/0OZPuHO7",
+      "published_at": "2026-10-05T13:00:04.282490"
     },
     "post-04-private-root-ca-sub-ca-pki.rst": {
       "title": "Why Public CAs Fail in Private Infrastructure: Building Your Own Enterprise Root & Sub-CA",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc4NzI1XQ==",
-      "slug": "OmdGQ4MF",
-      "url": "https://contra.com/community/OmdGQ4MF",
-      "published_at": "2026-09-21T14:00:03.888604"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDU5NzIxXQ==",
+      "slug": "XaqhN8Pq",
+      "url": "https://contra.com/community/XaqhN8Pq",
+      "published_at": "2026-10-05T14:00:04.179438"
     },
     "post-05-custom-linux-distros-mkosi-uki.rst": {
       "title": "Why Mutable Linux is an Operational Liability: Building Custom Immutable OS Images with mkosi & UKI",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc4ODk0XQ==",
-      "slug": "Q4coVI7Q",
-      "url": "https://contra.com/community/Q4coVI7Q",
-      "published_at": "2026-09-21T15:00:03.615436"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDU5OTY1XQ==",
+      "slug": "petiVhhj",
+      "url": "https://contra.com/community/petiVhhj",
+      "published_at": "2026-10-05T15:00:04.595780"
     },
     "post-06-ssh-sprawl-freeipa-identity.rst": {
       "title": "Who Has SSH Access to Your Production Fleet Right Now? The Danger of Scattered Keys",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzc5MDg1XQ==",
-      "slug": "In0xlhtp",
-      "url": "https://contra.com/community/In0xlhtp",
-      "published_at": "2026-09-21T16:00:03.593797"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDYwMTI5XQ==",
+      "slug": "8Fjc7SsT",
+      "url": "https://contra.com/community/8Fjc7SsT",
+      "published_at": "2026-10-05T16:00:03.889218"
     },
     "post-07-kubernetes-overkill-podman-quadlets.rst": {
       "title": "Why You Probably Don't Need Kubernetes: The Power of Rootless Podman & Systemd Quadlets",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzgzMDY2XQ==",
-      "slug": "I058skSw",
-      "url": "https://contra.com/community/I058skSw",
-      "published_at": "2026-09-22T09:00:04.132722"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDY0NjU2XQ==",
+      "slug": "YTqQa5GU",
+      "url": "https://contra.com/community/YTqQa5GU",
+      "published_at": "2026-10-06T09:00:04.608936"
     },
     "post-08-perimeter-vpn-ransomware-zero-trust.rst": {
       "title": "Your Corporate VPN is an Open Invitation for Ransomware Lateral Movement",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzgzMzY4XQ==",
-      "slug": "2FfrXolr",
-      "url": "https://contra.com/community/2FfrXolr",
-      "published_at": "2026-09-22T10:00:03.900957"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDY1MTE3XQ==",
+      "slug": "uEU3d9yP",
+      "url": "https://contra.com/community/uEU3d9yP",
+      "published_at": "2026-10-06T10:00:03.805844"
     },
     "post-09-vmware-broadcom-kvm-rescue.rst": {
       "title": "Broadcom License Shock: Why VMware Migrations Don't Have to Be High-Risk",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzgzNjQ4XQ==",
-      "slug": "5VkH1QbJ",
-      "url": "https://contra.com/community/5VkH1QbJ",
-      "published_at": "2026-09-22T11:00:04.459699"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDY1NDkwXQ==",
+      "slug": "x4XLJXFi",
+      "url": "https://contra.com/community/x4XLJXFi",
+      "published_at": "2026-10-06T11:00:03.997301"
     },
     "post-10-alert-fatigue-golden-signals.rst": {
       "title": "Alert Fatigue Kills SREs: The 4 Golden Signals vs 300 Noisy Slack Pings",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzgzOTIxXQ==",
-      "slug": "rglhPrB6",
-      "url": "https://contra.com/community/rglhPrB6",
-      "published_at": "2026-09-22T12:00:04.065195"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDY1ODIxXQ==",
+      "slug": "3QDCFtHl",
+      "url": "https://contra.com/community/3QDCFtHl",
+      "published_at": "2026-10-06T12:00:03.443198"
     },
     "post-11-clock-drift-distributed-databases.rst": {
       "title": "Why Clocks Drift and Break Your Distributed Database: The Chrony Stratum-1 Fix",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg0MTY0XQ==",
-      "slug": "b3FSQLdN",
-      "url": "https://contra.com/community/b3FSQLdN",
-      "published_at": "2026-09-22T13:00:04.088557"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDY2MTI3XQ==",
+      "slug": "ueGUhv7k",
+      "url": "https://contra.com/community/ueGUhv7k",
+      "published_at": "2026-10-06T13:00:04.147109"
     },
     "post-12-dns-spoofing-bind9-dnssec.rst": {
       "title": "The Hidden Vulnerability in Your DNS: Why Split-Horizon BIND9 & DNSSEC Are Mandatory",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg0Mzc2XQ==",
-      "slug": "P7wOSw1s",
-      "url": "https://contra.com/community/P7wOSw1s",
-      "published_at": "2026-09-22T14:00:03.752673"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDY2NDYzXQ==",
+      "slug": "tLYxkatt",
+      "url": "https://contra.com/community/tLYxkatt",
+      "published_at": "2026-10-06T14:00:04.186440"
     },
     "post-13-email-deliverability-exu-suite.rst": {
       "title": "Email Deliverability Hell: How to Achieve a 10/10 Score Without SaaS Extortion",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg0NTg0XQ==",
-      "slug": "rPgWQYPF",
-      "url": "https://contra.com/community/rPgWQYPF",
-      "published_at": "2026-09-22T15:00:04.153147"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDY2NzQxXQ==",
+      "slug": "Pr9tQrxZ",
+      "url": "https://contra.com/community/Pr9tQrxZ",
+      "published_at": "2026-10-06T15:00:03.844091"
     },
     "post-14-docker-root-daemon-vulnerability.rst": {
       "title": "The Danger of Running Docker as Root on Production Bare Metal",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg0NzI1XQ==",
-      "slug": "GiYu8hzu",
-      "url": "https://contra.com/community/GiYu8hzu",
-      "published_at": "2026-09-22T16:00:04.461817"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDY2OTg5XQ==",
+      "slug": "OHAD4njc",
+      "url": "https://contra.com/community/OHAD4njc",
+      "published_at": "2026-10-06T16:00:04.193404"
     },
     "post-15-manual-installs-rpm-dnf-repos.rst": {
       "title": "The Chaos of Manual Software Installs: Enterprise RPM Packaging & GPG Signing",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg4NTY3XQ==",
-      "slug": "fRAozEA5",
-      "url": "https://contra.com/community/fRAozEA5",
-      "published_at": "2026-09-23T09:00:04.335856"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDcxMzMwXQ==",
+      "slug": "9acW1sas",
+      "url": "https://contra.com/community/9acW1sas",
+      "published_at": "2026-10-07T09:00:03.452910"
     },
     "post-16-ai-agents-deterministic-mcp-harness.rst": {
       "title": "Why Most \"AI Agents\" Fail in Production: Probabilistic Scripts vs Deterministic Harnesses",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg4OTIyXQ==",
-      "slug": "s3cv87dH",
-      "url": "https://contra.com/community/s3cv87dH",
-      "published_at": "2026-09-23T10:00:03.685569"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDcxNzg0XQ==",
+      "slug": "uISKMM5i",
+      "url": "https://contra.com/community/uISKMM5i",
+      "published_at": "2026-10-07T10:00:04.243629"
     },
     "post-17-ceph-storage-rebalance-death-spiral.rst": {
       "title": "The Ceph Rebalance Death Spiral: Why Unsegregated Networks Freeze Production Cloud Hypervisors",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg5MjUwXQ==",
-      "slug": "v1MLRPps",
-      "url": "https://contra.com/community/v1MLRPps",
-      "published_at": "2026-09-23T11:00:03.528465"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDcyMDc2XQ==",
+      "slug": "d9Shsbai",
+      "url": "https://contra.com/community/d9Shsbai",
+      "published_at": "2026-10-07T11:00:03.857385"
     },
     "post-18-docker-firewall-bypass-iptables.rst": {
       "title": "The Docker Firewall Trap: Why Your Container Ports Are Silently Exposed to the World",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg5NjEwXQ==",
-      "slug": "i4ou75MB",
-      "url": "https://contra.com/community/i4ou75MB",
-      "published_at": "2026-09-23T12:00:04.537038"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDcyNDAxXQ==",
+      "slug": "VWVajxgJ",
+      "url": "https://contra.com/community/VWVajxgJ",
+      "published_at": "2026-10-07T12:00:04.415513"
     },
     "post-19-postgresql-autovacuum-wraparound-crisis.rst": {
       "title": "PostgreSQL Autovacuum Starvation: The Countdown to Emergency Transaction Wraparound",
-      "post_id": "WyJTb2NpYWxQb3N0IiwxMzg5ODg0XQ==",
-      "slug": "7xzWAK6s",
-      "url": "https://contra.com/community/7xzWAK6s",
-      "published_at": "2026-09-23T13:00:03.357504"
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDcyNjU5XQ==",
+      "slug": "BU6C88A7",
+      "url": "https://contra.com/community/BU6C88A7",
+      "published_at": "2026-10-07T13:00:04.203531"
     },
     "post-20-libvirt-kvm-numa-node-latency.rst": {
       "title": "Why Your KVM Database VM Stutters: The Hidden Cost of Cross-NUMA Memory Access",
@@ -174,6 +174,279 @@
       "slug": "ymvPvj0g",
       "url": "https://contra.com/community/ymvPvj0g",
       "published_at": "2026-09-29T13:00:04.077072"
+    },
+    "post-26-systemd-cgroupsv2-oom-killer-memory-leaks.rst": {
+      "title": "Why the Linux OOM Killer Nukes Your Database First: cgroups v2 & Memory Protection",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDIzODQxXQ==",
+      "slug": "aWvSqpxF",
+      "url": "https://contra.com/community/aWvSqpxF",
+      "published_at": "2026-09-29T14:00:04.372242"
+    },
+    "post-27-bgp-evpn-bare-metal-sdn-bird.rst": {
+      "title": "The Dynamic Routing Trap: Why Static Default Gateways Fail in Multi-Rack Datacenters",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDI0MDk2XQ==",
+      "slug": "Mt6jZ0mr",
+      "url": "https://contra.com/community/Mt6jZ0mr",
+      "published_at": "2026-09-29T15:00:03.869169"
+    },
+    "post-28-prometheus-cardinality-explosion-thanos.rst": {
+      "title": "Prometheus High-Cardinality Explosion: When Metrics Scrapes Crash Your Monitoring Node",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDI0MzExXQ==",
+      "slug": "bzIGtcPB",
+      "url": "https://contra.com/community/bzIGtcPB",
+      "published_at": "2026-09-29T16:00:04.038504"
+    },
+    "post-29-mariadb-galera-split-brain-arbitrator.rst": {
+      "title": "The MariaDB Galera Split-Brain Trap: Why 2-Node Synchronous Clusters Are an Illusion",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDI4NzA5XQ==",
+      "slug": "K6O0Lyz4",
+      "url": "https://contra.com/community/K6O0Lyz4",
+      "published_at": "2026-09-30T09:00:04.410201"
+    },
+    "post-30-ansible-immutable-configuration-drift.rst": {
+      "title": "Ansible Playbook Drift: Why 500-Line Automation Scripts Still Leave Snowflake Servers",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDI5MTMxXQ==",
+      "slug": "elFd0Yze",
+      "url": "https://contra.com/community/elFd0Yze",
+      "published_at": "2026-09-30T10:00:08.181771"
+    },
+    "post-31-cloud-repatriation-bare-metal-economics.rst": {
+      "title": "The Cloud Repatriation Math: Slashing $15,000/Month AWS Bills with Sovereign Bare-Metal",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDI5NTExXQ==",
+      "slug": "lDgdru9J",
+      "url": "https://contra.com/community/lDgdru9J",
+      "published_at": "2026-09-30T11:00:03.883504"
+    },
+    "post-32-systemd-service-sandboxing-security.rst": {
+      "title": "Systemd Service Sandboxing: Why Running Daemons Without Linux Namespaces is Reckless",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDI5ODU5XQ==",
+      "slug": "7CXzxOZi",
+      "url": "https://contra.com/community/7CXzxOZi",
+      "published_at": "2026-09-30T12:00:03.972911"
+    },
+    "post-33-tmp-noexec-nosuid-filesystem-hardening.rst": {
+      "title": "The /tmp Insecurity Trap: Why Mounting Without noexec, nosuid, and nodev Invites Malware Execution",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDMwMTYzXQ==",
+      "slug": "EfTvZmEf",
+      "url": "https://contra.com/community/EfTvZmEf",
+      "published_at": "2026-09-30T13:00:04.180459"
+    },
+    "post-34-kernel-network-sysctl-hardening.rst": {
+      "title": "Default Linux Kernel Network Stack Vulnerabilities: Why Out-of-the-Box Sysctls Fail Production",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDMwNDYyXQ==",
+      "slug": "Lh2G4WhS",
+      "url": "https://contra.com/community/Lh2G4WhS",
+      "published_at": "2026-09-30T14:00:04.504964"
+    },
+    "post-35-systemd-service-watchdog-flapping.rst": {
+      "title": "Silent Service Hangs: How Systemd Watchdogs and Restart Rate Limiting Prevent Flapping Catastrophes",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDMwNjcwXQ==",
+      "slug": "N1xW7kUp",
+      "url": "https://contra.com/community/N1xW7kUp",
+      "published_at": "2026-09-30T15:00:04.593197"
+    },
+    "post-36-nvme-io-schedulers-database-throughput.rst": {
+      "title": "The NVMe I/O Scheduler Mistake: Why Legacy Disk Algorithms Throttle Modern Solid-State Storage",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDMwOTA4XQ==",
+      "slug": "kBR3Ggwm",
+      "url": "https://contra.com/community/kBR3Ggwm",
+      "published_at": "2026-09-30T16:00:03.932725"
+    },
+    "post-37-auditd-syscall-monitoring-immutable-rules.rst": {
+      "title": "The Untracked Root Breach: Implementing Immutable Linux Syscall Auditing with auditd",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDM1NDA1XQ==",
+      "slug": "UYiMTpxb",
+      "url": "https://contra.com/community/UYiMTpxb",
+      "published_at": "2026-10-01T09:00:03.910195"
+    },
+    "post-38-zram-compressed-swap-preventing-oom.rst": {
+      "title": "Disk Swap Thrashing vs Compressed RAM: Why Modern Linux Fleets Depend on zram-generator",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDM1ODgwXQ==",
+      "slug": "7DwrmpI4",
+      "url": "https://contra.com/community/7DwrmpI4",
+      "published_at": "2026-10-01T10:00:03.763154"
+    },
+    "post-39-pam-stack-order-privilege-escalation.rst": {
+      "title": "The Pluggable Authentication Module (PAM) Trap: How Misordered Directives Bypass Security",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDM2MzU0XQ==",
+      "slug": "X8PBRLHb",
+      "url": "https://contra.com/community/X8PBRLHb",
+      "published_at": "2026-10-01T11:00:04.056614"
+    },
+    "post-40-dual-bank-ab-immutable-os-rollbacks.rst": {
+      "title": "Zero-Downtime OS Upgrades: Implementing Dual-Bank A/B Bootable Partitions with systemd-sysupdate",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDM2NzM2XQ==",
+      "slug": "qtINA2XB",
+      "url": "https://contra.com/community/qtINA2XB",
+      "published_at": "2026-10-01T12:00:03.808961"
+    },
+    "post-41-postgresql-connection-starvation-pgbouncer.rst": {
+      "title": "PostgreSQL Connection Starvation: Why Forking 500 Backend Processes Destroys Latency",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDM3MDcxXQ==",
+      "slug": "XJffcqha",
+      "url": "https://contra.com/community/XJffcqha",
+      "published_at": "2026-10-01T13:00:04.610067"
+    },
+    "post-42-mariadb-innodb-buffer-pool-default-trap.rst": {
+      "title": "The 128MB Default Trap: Why Your 64GB Database Server is Crawling on Disk I/O",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDM3NDU3XQ==",
+      "slug": "WhP7qsuP",
+      "url": "https://contra.com/community/WhP7qsuP",
+      "published_at": "2026-10-01T14:00:04.122217"
+    },
+    "post-43-database-read-after-write-replication-lag.rst": {
+      "title": "Read-After-Write Consistency Bugs: How Async Database Replication Breaks User Experience",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDM3NzUwXQ==",
+      "slug": "zx7Z1cdy",
+      "url": "https://contra.com/community/zx7Z1cdy",
+      "published_at": "2026-10-01T15:00:04.427348"
+    },
+    "post-44-redis-single-threaded-blocking-commands.rst": {
+      "title": "The Single-Threaded Freeze: Why Running KEYS * on Production Redis Halts Your Entire Platform",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDM4MDAwXQ==",
+      "slug": "4UlZ0StV",
+      "url": "https://contra.com/community/4UlZ0StV",
+      "published_at": "2026-10-01T16:00:03.950064"
+    },
+    "post-45-haproxy-stick-tables-ddos-rate-limiting.rst": {
+      "title": "Stopping Layer-7 Flood Attacks at the Edge: In-Memory Rate Limiting with HAProxy Stick-Tables",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDQyNTUxXQ==",
+      "slug": "aVSpFcne",
+      "url": "https://contra.com/community/aVSpFcne",
+      "published_at": "2026-10-02T09:00:04.018442"
+    },
+    "post-46-caddy-letsencrypt-rate-limit-lockout.rst": {
+      "title": "The Let's Encrypt 429 Lockout: Why Automatic TLS in Staging Environments Breaks Deployments",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDQ0Mzg2XQ==",
+      "slug": "ODetWTEK",
+      "url": "https://contra.com/community/ODetWTEK",
+      "published_at": "2026-10-02T16:00:03.945311"
+    },
+    "post-47-bind9-open-recursion-amplification-ddos.rst": {
+      "title": "The Open Recursion Hazard: Why Unrestricted DNS Servers Become Global DDoS Amplifiers",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDQ3NTU3XQ==",
+      "slug": "G3Ju9Eo2",
+      "url": "https://contra.com/community/G3Ju9Eo2",
+      "published_at": "2026-10-03T09:00:03.732196"
+    },
+    "post-48-tcp-keepalive-firewall-conntrack-timeouts.rst": {
+      "title": "The Phantom Connection: Why Stateful Firewalls Silently Sever Idle Database & Worker Sockets",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDQ3ODA5XQ==",
+      "slug": "virbh4oO",
+      "url": "https://contra.com/community/virbh4oO",
+      "published_at": "2026-10-03T10:00:04.032943"
+    },
+    "post-49-ipv6-dual-stack-routing-black-holes.rst": {
+      "title": "Dual-Stack IPv6 Routing Black Holes: Why Incomplete IPv6 Configurations Stall Web Applications",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDQ4MDU0XQ==",
+      "slug": "MBp26C6n",
+      "url": "https://contra.com/community/MBp26C6n",
+      "published_at": "2026-10-03T11:00:03.890838"
+    },
+    "post-50-tls-13-zero-rtt-replay-attacks.rst": {
+      "title": "The TLS 1.3 0-RTT Vulnerability: How Early Data Replays Compromise Non-Idempotent APIs",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDQ4MzI2XQ==",
+      "slug": "7pZ0bGHi",
+      "url": "https://contra.com/community/7pZ0bGHi",
+      "published_at": "2026-10-03T12:00:03.578359"
+    },
+    "post-51-ceph-bluestore-rocksdb-write-amplification.rst": {
+      "title": "Ceph BlueStore RocksDB Bottlenecks: Why Dedicated NVMe WAL/DB Partitions Are Essential",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDQ4NTgyXQ==",
+      "slug": "5aUPMsQ7",
+      "url": "https://contra.com/community/5aUPMsQ7",
+      "published_at": "2026-10-03T13:00:04.034580"
+    },
+    "post-52-virtio-memory-ballooning-latency-spikes.rst": {
+      "title": "VirtIO Memory Ballooning: Why Dynamic RAM Stealing Causes Unpredictable VM Latency Spikes",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDQ4NzkyXQ==",
+      "slug": "Jxji96WM",
+      "url": "https://contra.com/community/Jxji96WM",
+      "published_at": "2026-10-03T14:00:04.749021"
+    },
+    "post-53-kvm-live-migration-network-saturation.rst": {
+      "title": "Live VM Migration Bandwidth Choke: Preventing Hypervisor Network Saturation During Evacuations",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDQ4OTY1XQ==",
+      "slug": "xweIHsAl",
+      "url": "https://contra.com/community/xweIHsAl",
+      "published_at": "2026-10-03T15:00:04.085212"
+    },
+    "post-54-cloud-nat-gateway-vpc-endpoint-finops.rst": {
+      "title": "The Cloud NAT Gateway Bill Shock: Why Missing VPC Endpoints Drain $1,000s in S3 & GCS Traffic",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDQ5MTA2XQ==",
+      "slug": "WjxhBzcZ",
+      "url": "https://contra.com/community/WjxhBzcZ",
+      "published_at": "2026-10-03T16:00:04.032767"
+    },
+    "post-55-unattached-elastic-ips-orphan-resources.rst": {
+      "title": "Orphan Cloud Infrastructure: The Silent Cost Leak of Unattached IPs, Disks, and Old Load Balancers",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDUyMjE0XQ==",
+      "slug": "3q0Xajzh",
+      "url": "https://contra.com/community/3q0Xajzh",
+      "published_at": "2026-10-04T09:00:04.874847"
+    },
+    "post-56-multi-cloud-egress-penalties-architecture.rst": {
+      "title": "The Multi-Cloud Egress Penalty: Why Splitting Database and App Across Clouds Destroys Budgets",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDUyNDY0XQ==",
+      "slug": "YzTEXDPd",
+      "url": "https://contra.com/community/YzTEXDPd",
+      "published_at": "2026-10-04T10:00:03.856235"
+    },
+    "post-57-freeipa-kerberos-cross-realm-srv-records.rst": {
+      "title": "Kerberos Ticket Failures: Why Missing DNS SRV Records Break FreeIPA Cross-Realm Trust",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDUyNzUwXQ==",
+      "slug": "FGFYVo8O",
+      "url": "https://contra.com/community/FGFYVo8O",
+      "published_at": "2026-10-04T11:00:03.806579"
+    },
+    "post-58-ssh-host-key-fingerprint-pinning-security.rst": {
+      "title": "The StrictHostKeyChecking Blindspot: Hardening Enterprise SSH with DNS SSHFP & Signed CA Keys",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDUzMDI0XQ==",
+      "slug": "hv7eloWD",
+      "url": "https://contra.com/community/hv7eloWD",
+      "published_at": "2026-10-04T12:00:04.411740"
+    },
+    "post-59-dkim-key-rotation-cryptographic-hygiene.rst": {
+      "title": "Obsolete 1024-Bit DKIM Keys: Automated 2048-Bit Cryptographic Rotation for Enterprise Mail",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDUzMjQ4XQ==",
+      "slug": "JEzhshrt",
+      "url": "https://contra.com/community/JEzhshrt",
+      "published_at": "2026-10-04T13:00:03.640693"
+    },
+    "post-60-sovereign-mail-reverse-dns-ptr-mismatch.rst": {
+      "title": "The PTR Record Trap: Why Missing Reverse DNS Lands Sovereign Mail Straight in Spam Folders",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDUzNDc5XQ==",
+      "slug": "F67dwmf1",
+      "url": "https://contra.com/community/F67dwmf1",
+      "published_at": "2026-10-04T14:00:03.969153"
+    },
+    "post-61-ci-cd-docker-socket-cloud-iam-theft.rst": {
+      "title": "Mounting /var/run/docker.sock in CI/CD: The Direct Path to Host Root & Cloud IAM Theft",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDUzNjMyXQ==",
+      "slug": "joQE59iS",
+      "url": "https://contra.com/community/joQE59iS",
+      "published_at": "2026-10-04T15:00:03.994589"
+    },
+    "post-62-air-gapped-package-caching-build-resilience.rst": {
+      "title": "Upstream Dependency Outages: Why Production CI/CD Pipelines Require Local DNF & Artifact Mirrors",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDUzNzU5XQ==",
+      "slug": "zfroRTHN",
+      "url": "https://contra.com/community/zfroRTHN",
+      "published_at": "2026-10-04T16:00:04.373187"
+    },
+    "post-63-grafana-query-storms-prometheus-ddos.rst": {
+      "title": "Self-Inflicted Monitoring Outages: How 50 Uncached Grafana Dashboards Crash Prometheus",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDU4MDY1XQ==",
+      "slug": "kFal4phb",
+      "url": "https://contra.com/community/kFal4phb",
+      "published_at": "2026-10-05T09:00:03.909191"
+    },
+    "post-64-deterministic-ai-agent-harness-mcp.rst": {
+      "title": "Beyond Prompt Engineering: Why Enterprise AI Agents Require Typed Tool Contracts and Sandboxed Runtimes",
+      "post_id": "WyJTb2NpYWxQb3N0IiwxNDU4NDQwXQ==",
+      "slug": "ewHYRDyN",
+      "url": "https://contra.com/community/ewHYRDyN",
+      "published_at": "2026-10-05T10:00:04.633073"
     }
   },
   "queue_order": []

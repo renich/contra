@@ -397,5 +397,53 @@ Forensic Post Catalog
    * *Problem Domain*: Probabilistic LLM wrapper failures, hallucinated tool calls, Model Context Protocol (MCP) schemas, isolated sandbox runtimes.
    * *Attached Banner*: ``assets/banners/service-ai-agent.jpg``
 
+#. `Post 65: VMware to KVM: Why Naive Disk Migrations Crash Windows with INACCESSIBLE_BOOT_DEVICE <post-65-vmware-to-kvm-virt-v2v-windows-bsod.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Windows storage controller driver missing VirtIO, 0x0000007B BSOD boot loops, offline registry injection with virt-v2v.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 66: The Thin-Provisioning Explosion: How qemu-img Convert Fills Enterprise Storage Pools <post-66-vmware-to-kvm-qemu-img-sparse-thin-provisioning.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: VMDK thin-to-thick conversion blowup, unmapped zero blocks, -S 4k sparse hole-punching, direct Ceph RBD network streaming.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 67: vSphere Distributed Switch to Linux Bridge: Wire-Speed Enterprise VLAN Filtering Without OVS <post-67-vmware-to-kvm-dvs-to-linux-bridge-vlan-filtering.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Complex OVS daemon overhead, multi-bridge sprawl, native Linux bridge vlan_filtering, LACP bond0 trunking.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 68: Storage vMotion on Open Source: Live Cross-Pool Disk Migration Using QEMU Dirty Bitmaps <post-68-vmware-to-kvm-storage-vmotion-qemu-dirty-bitmaps.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Proprietary Storage vMotion lock-in, QEMU drive-mirror and dirty bitmap block tracking, zero-downtime volume migration via NBD.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 69: The Proxmox Myth: Why Enterprise KVM Stacks Run on Hardened Linux & Raw Libvirt <post-69-vmware-to-kvm-proxmox-myth-enterprise-libvirt.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Proprietary GUI cluster state engines (pmxcfs) quorum freeze, Enterprise Linux stability, declarative Libvirt XML, GitOps automation.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 70: Replacing Veeam Without Vendor Lock-In: Enterprise Incremental VM Backups with QEMU Bitmaps <post-70-vmware-to-kvm-snapshot-chains-incremental-backup.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: VMware CBT locking and expensive licensing, QEMU dirty bitmap incremental backups, non-blocking zero-downtime snapshots.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 71: Why Your Migrated Database Crawls: The vNUMA Topology Trap in Libvirt KVM <post-71-vmware-to-kvm-numa-pinning-database-performance.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Interconnect bus latency across multi-socket CPUs, CFS floating thread thrashing, numatune strict memory binding, 1:1 vCPU pinning.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
+#. `Post 72: vSphere HA Without Broadcom: Deterministic Hypervisor Failover with Pacemaker STONITH <post-72-vmware-to-kvm-vsphere-ha-pacemaker-stonith.rst>`_
+   
+   * *Target Service*: VMware Virtualization Rescue: Sovereign KVM & Ceph Migration
+   * *Problem Domain*: Split-brain data corruption during host failover, IPMI/iLO/Redfish hardware fencing (STONITH), Pacemaker & Corosync VM failover.
+   * *Attached Banner*: ``assets/banners/service-vmware-rescue.jpg``
+
 
 
