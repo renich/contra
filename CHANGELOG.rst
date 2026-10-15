@@ -8,6 +8,20 @@ The format is based on `Keep a Changelog <https://keepachangelog.com/en/1.0.0/>`
 
 Formatting Standard: All documentation strictly follows Sphinx reStructuredText conventions with zero spaces around forward slashes (``word/word``).
 
+Version 1.4.1 (2026-10-15)
+==========================
+
+Fixed (v1.4.1)
+--------------
+
+* **Contra Community BlockNote AST Formatting & Link Rendering**:
+   * Updated ``parse_content_blocks`` in ``scripts/contra-community.py`` after verifying Contra's frontend BlockNote schema (``textStyles`` disabled, ``paragraph`` blocks with ``link`` inline nodes enabled).
+   * Stripped raw reStructuredText inline markup (``**bold**`` and ````code````) so published posts do not display literal asterisks or double backticks.
+   * Split body content per line so numbered items and bullet points render as distinct paragraph blocks instead of collapsing into single run-on paragraphs.
+   * Converted service and portfolio URLs into native BlockNote ``"type": "link"`` inline nodes so call-to-action links are directly clickable in the Contra feed.
+* **Contra MCP CLI Job Feed Null-Safety**:
+   * Fixed ``AttributeError`` in ``cmd_feed`` within ``scripts/contra-cli.py`` when open job listings return ``budget: null``.
+
 Version 1.4.0 (2026-10-08)
 ==========================
 

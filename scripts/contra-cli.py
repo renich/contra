@@ -182,11 +182,11 @@ def cmd_feed(args):
     entries = sc.get("entries", [])
     print(f"=== Contra Job Feed ({len(entries)} items shown, total: {sc.get('totalCount')}) ===")
     for e in entries:
-        j = e.get("job", {})
+        j = e.get("job") or {}
         title = j.get("title")
-        roles = ", ".join(j.get("roles", []))
-        b = j.get("budget", {})
-        btype = b.get("type", "")
+        roles = ", ".join(j.get("roles") or [])
+        b = j.get("budget") or {}
+        btype = b.get("type", "Unspecified")
         fmin = b.get("feeMin", "")
         fmax = b.get("feeMax", "")
         url = j.get("publicUrl")

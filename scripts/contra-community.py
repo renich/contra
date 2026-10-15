@@ -169,15 +169,58 @@ def upload_image(image_path: str, cookie_header: str) -> Tuple[str, str]:
         return contra_image_id, cld_data.get("public_id")
 
 
+def clean_rst_inline(text: str) -> str:
+    """
+    Strips raw reStructuredText inline markup (**bold** and ``code``)
+    because Contra's SocialPost BlockNote schema disables textStyles.
+    """
+    text = re.sub(r"``([^`]+)``", r"\1", text)
+    text = re.sub(r"\*\*([^*]+)\*\*", r"\1", text)
+    return text
+
+
+def parse_inline_content(line: str) -> List[Dict]:
+    """
+    Splits a line into plain text and clickable BlockNote link inline nodes.
+    """
+    parts = re.split(r"(https?://\S+)", line)
+    content = []
+    for part in parts:
+        if not part:
+            continue
+        if re.match(r"^https?://\S+$", part):
+            content.append({
+                "type": "link",
+                "href": part,
+                "content": [
+                    {
+                        "type": "text",
+                        "text": part,
+                        "styles": {}
+                    }
+                ]
+            })
+        else:
+            content.append({
+                "type": "text",
+                "text": part,
+                "styles": {}
+            })
+    return content
+
+
 def parse_content_blocks(raw_text: str) -> List[Dict]:
     """
-    Parses plain text or markdown-style paragraphs into BlockNote AST blocks.
+    Parses RST/plain text lines into BlockNote paragraph AST blocks with
+    clean inline text and native clickable URL links.
     """
-    paragraphs = [p.strip() for p in raw_text.split("\n\n") if p.strip()]
+    lines = [line.strip() for line in raw_text.splitlines() if line.strip()]
     blocks = []
-    for p in paragraphs:
-        # Flatten internal single newlines to space for clean paragraph flow
-        clean_text = " ".join(p.split("\n"))
+    for line in lines:
+        clean_line = clean_rst_inline(line)
+        inline_nodes = parse_inline_content(clean_line)
+        if not inline_nodes:
+            continue
         blocks.append({
             "id": str(uuid.uuid4()),
             "type": "paragraph",
@@ -186,13 +229,7 @@ def parse_content_blocks(raw_text: str) -> List[Dict]:
                 "textAlignment": "left",
                 "backgroundColor": "default"
             },
-            "content": [
-                {
-                    "text": clean_text,
-                    "type": "text",
-                    "styles": {}
-                }
-            ],
+            "content": inline_nodes,
             "children": []
         })
     return blocks
