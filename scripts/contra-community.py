@@ -22,13 +22,13 @@ from typing import Dict, List, Optional, Tuple
 
 API_URL = "https://contra.com/api/"
 CLOUDINARY_UPLOAD_URL = "https://contra.api-fast.cloudinary.com/v1_1/contra/auto/upload"
-USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"
-RELEASE_VERSION = "fffed5c1"
+USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+RELEASE_VERSION = "f88fe945"
 
 # Persisted Relay GraphQL Query/Mutation IDs
 MUTATION_GET_CLOUDINARY_SIG = "187bb9d5c5c205b1bd137c46bdd3d62d"
 MUTATION_CREATE_CONTRA_IMAGE = "48ee657d01990cb1d3bb77a5def5c954"
-MUTATION_CREATE_SOCIAL_POST = "35433ba15cf4bb83b6ecf3ad6b35dcc7"
+MUTATION_CREATE_SOCIAL_POST = "15447142cf77eb5a64e4c618b7a192ab"
 
 
 def borrow_firefox_session() -> str:
@@ -103,6 +103,9 @@ def upload_image(image_path: str, cookie_header: str) -> Tuple[str, str]:
         method="POST"
     )
     with urllib.request.urlopen(req) as resp:
+        set_cookies = [h.split("=", 1)[0].strip() for h in (resp.headers.get_all("Set-Cookie") or [])]
+        if set_cookies:
+            print(f"[*] Signature Set-Cookie names: {', '.join(set_cookies)}")
         res_json = json.loads(resp.read().decode("utf-8"))
         if "errors" in res_json or not res_json.get("data"):
             err_msg = json.dumps(res_json.get("errors", res_json))
@@ -314,8 +317,8 @@ def publish_post(
                 "uploadedVideos": [],
                 "webPageMetadataIds": []
             },
-            "shouldAppend": False,
-            "shouldPrepend": True
+            "shouldAppend": bool(parent_post_id),
+            "shouldPrepend": not bool(parent_post_id)
         }
     }
 
@@ -328,6 +331,9 @@ def publish_post(
     )
 
     with urllib.request.urlopen(req) as resp:
+        set_cookies = [h.split("=", 1)[0].strip() for h in (resp.headers.get_all("Set-Cookie") or [])]
+        if set_cookies:
+            print(f"[*] Response Set-Cookie names: {', '.join(set_cookies)}")
         res = json.loads(resp.read().decode("utf-8"))
         if "errors" in res:
             raise RuntimeError(f"GraphQL Errors: {json.dumps(res['errors'], indent=2)}")
@@ -436,7 +442,7 @@ def main():
             text=content,
             image_path=args.image,
             tags=[],
-            share_to_feed=False,
+            share_to_feed=True,
             add_to_profile=False,
             parent_post_id=parent_id
         )
