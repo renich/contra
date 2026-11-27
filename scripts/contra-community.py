@@ -256,7 +256,8 @@ def publish_post(
     image_path: Optional[str] = None,
     tags: Optional[List[str]] = None,
     share_to_feed: bool = True,
-    add_to_profile: bool = False
+    add_to_profile: bool = False,
+    parent_post_id: Optional[str] = None
 ) -> Dict:
     cookie_header = borrow_firefox_session()
     headers = get_headers(cookie_header, "useCreateSocialPostMutationMutation")
@@ -272,7 +273,10 @@ def publish_post(
         })
 
     body_blocks = parse_content_blocks(text)
-    clean_tags = sanitize_tags(tags or ["devops", "infrastructure", "linux", "sre"])
+    if parent_post_id:
+        clean_tags = sanitize_tags(tags) if tags else []
+    else:
+        clean_tags = sanitize_tags(tags or ["devops", "infrastructure", "linux", "sre"])
 
     post_uid = "".join(random.choices(string.ascii_letters + string.digits, k=8))
     feed_session = str(uuid.uuid4())
@@ -294,7 +298,7 @@ def publish_post(
                 "isInternalTeamOnly": False,
                 "isQuickShare": False,
                 "isSyndicated": False,
-                "parentSocialPostId": None,
+                "parentSocialPostId": parent_post_id,
                 "poll": None,
                 "postedOnBehalfOfWorkspaceId": None,
                 "repostSocialPostId": None,
@@ -368,6 +372,15 @@ def main():
     p_post.add_argument("--no-feed", action="store_true", help="Do not share to community feed")
     p_post.add_argument("--no-profile", action="store_true", help="Do not add to user profile")
 
+    # Reply command
+    p_reply = subparsers.add_parser("reply", help="Reply to a community post or comment")
+    parent_grp = p_reply.add_mutually_exclusive_group(required=True)
+    parent_grp.add_argument("--parent-id", help="Relay SocialPost ID to reply to (e.g. WyJTb2NpYWxQb3N0IiwxNjgyMzE2XQ==)")
+    parent_grp.add_argument("--parent-slug", help="Post slug to resolve and reply to (e.g. LPokGGgi)")
+    p_reply.add_argument("--text", help="Reply text content")
+    p_reply.add_argument("--file", help="File containing reply text")
+    p_reply.add_argument("--image", help="Optional path to local image attachment")
+
     # Get command
     p_get = subparsers.add_parser("get", help="Fetch community post details by slug")
     p_get.add_argument("slug", help="Post slug (e.g. xTdaMev8)")
@@ -399,6 +412,42 @@ def main():
         print(f"ID:   {post_id}")
         print(f"Slug: {post_slug}")
         print(f"URL:  https://contra.com/community/{post_slug}")
+        print("==================================================")
+
+    elif args.command == "reply":
+        if not args.text and not args.file:
+            parser.error("Either --text or --file must be specified.")
+
+        if args.file:
+            with open(args.file, "r", encoding="utf-8") as f:
+                content = f.read()
+        else:
+            content = args.text
+
+        parent_id = args.parent_id
+        if args.parent_slug:
+            target = get_post_by_slug(args.parent_slug)
+            if not target or not target.get("id"):
+                print(f"Parent post with slug '{args.parent_slug}' not found.", file=sys.stderr)
+                sys.exit(1)
+            parent_id = target["id"]
+
+        res = publish_post(
+            text=content,
+            image_path=args.image,
+            tags=[],
+            share_to_feed=False,
+            add_to_profile=False,
+            parent_post_id=parent_id
+        )
+        post_id = res.get("id")
+        post_slug = res.get("slug")
+        print("\n==================================================")
+        print("💬 Reply Published Successfully!")
+        print(f"Parent: {parent_id}")
+        print(f"ID:     {post_id}")
+        print(f"Slug:   {post_slug}")
+        print(f"URL:    https://contra.com/community/{post_slug}")
         print("==================================================")
 
     elif args.command == "get":
