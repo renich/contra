@@ -103,7 +103,11 @@ def upload_image(image_path: str, cookie_header: str) -> Tuple[str, str]:
         method="POST"
     )
     with urllib.request.urlopen(req) as resp:
-        sig_data = json.loads(resp.read().decode("utf-8"))["data"]["createCloudinaryUploadSignature"]
+        res_json = json.loads(resp.read().decode("utf-8"))
+        if "errors" in res_json or not res_json.get("data"):
+            err_msg = json.dumps(res_json.get("errors", res_json))
+            raise RuntimeError(f"Contra GraphQL signature request failed: {err_msg}")
+        sig_data = res_json["data"]["createCloudinaryUploadSignature"]
 
     # Step 2: Multipart Upload
     with open(image_path, "rb") as f:

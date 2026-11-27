@@ -214,12 +214,22 @@ def main():
 
     args = parser.parse_args()
 
-    if args.command == "next":
-        cmd_next()
-    elif args.command == "status":
-        cmd_status()
-    elif args.command == "publish":
-        publish_file(args.file)
+    try:
+        if args.command == "next":
+            cmd_next()
+        elif args.command == "status":
+            cmd_status()
+        elif args.command == "publish":
+            publish_file(args.file)
+    except RuntimeError as e:
+        print(f"[!] Contra dispatch skipped: {e}", file=sys.stderr)
+        if "UNAUTHENTICATED" in str(e):
+            send_desktop_notification(
+                title="⚠️ Contra Session Expired",
+                message="Please log in to https://contra.com in Firefox to resume automated post dispatching."
+            )
+            sys.exit(0)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
